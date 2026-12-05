@@ -8,7 +8,7 @@ module PL_Connector(
     input wire reset, // Reset pin
     input wire [4:0] pdm_data_in,
     
-    output wire pdm_clock,
+    output wire [4:0] pdm_clock,
     
     // Outputs into AXI4-LITE BUS
     output wire drone_detected_flag,

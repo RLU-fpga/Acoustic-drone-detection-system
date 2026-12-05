@@ -50,12 +50,11 @@
 // IP VLNV: xilinx.com:module_ref:axi_drone_detector:1.0
 // IP Revision: 1
 
-(* X_CORE_INFO = "axi_drone_detector,Vivado 2026.1" *)
-(* CHECK_LICENSE_TYPE = "interconnect_axi_drone_detector_0_1,axi_drone_detector,{}" *)
-(* CORE_GENERATION_INFO = "interconnect_axi_drone_detector_0_1,axi_drone_detector,{x_ipProduct=Vivado 2026.1,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=axi_drone_detector,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}" *)
+`timescale 1ns/1ps
+
 (* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
-module interconnect_axi_drone_detector_0_1 (
+module interconnect_axi_drone_detector_0_2 (
   pdm_data_in,
   pdm_clock,
   S_AXI_ACLK,
@@ -80,7 +79,7 @@ module interconnect_axi_drone_detector_0_1 (
 );
 
 input wire [4 : 0] pdm_data_in;
-output wire pdm_clock;
+output wire [4 : 0] pdm_clock;
 (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 S_AXI_ACLK CLK" *)
 (* X_INTERFACE_MODE = "slave" *)
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME S_AXI_ACLK, ASSOCIATED_BUSIF S_AXI, ASSOCIATED_RESET S_AXI_ARESETN, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN interconnect_processing_system7_0_0_FCLK_CLK0, INSERT_VIP 0" *)

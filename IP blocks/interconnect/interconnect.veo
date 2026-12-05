@@ -76,7 +76,7 @@ interconnect your_instance_name (
   .FIXED_IO_ps_clk(FIXED_IO_ps_clk), // inout wire FIXED_IO_ps_clk
   .FIXED_IO_ps_porb(FIXED_IO_ps_porb), // inout wire FIXED_IO_ps_porb
   .pdm_data_in_0(pdm_data_in_0), // input wire [4:0] pdm_data_in_0
-  .pdm_clock_0(pdm_clock_0) // output wire pdm_clock_0
+  .pdm_clock_0(pdm_clock_0) // output wire [4:0] pdm_clock_0
 );
 // INST_TAG_END ------  End cut for INSTANTIATION Template  ------
 

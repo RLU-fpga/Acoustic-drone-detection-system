@@ -6,7 +6,7 @@ module axi_drone_detector(
     input wire [4:0] pdm_data_in,
     
     (* X_INTERFACE_IGNORE = "true" *)
-    output wire pdm_clock,
+    output wire [4:0] pdm_clock,
     
     // AXI4-LITE clock and active low reset
     input wire S_AXI_ACLK,

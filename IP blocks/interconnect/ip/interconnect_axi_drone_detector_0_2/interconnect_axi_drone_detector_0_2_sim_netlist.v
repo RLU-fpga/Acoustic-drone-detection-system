@@ -2,21 +2,21 @@
 // Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
-// Date        : Tue Nov 24 07:04:31 2026
+// Date        : Thu Nov 26 07:51:40 2026
 // Host        : FPGA-MONSTER running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim {/home/rytis/Documents/GitHub/Acoustic-drone-detection-system/IP
-//               blocks/interconnect/ip/interconnect_axi_drone_detector_0_1/interconnect_axi_drone_detector_0_1_sim_netlist.v}
-// Design      : interconnect_axi_drone_detector_0_1
+//               blocks/interconnect/ip/interconnect_axi_drone_detector_0_2/interconnect_axi_drone_detector_0_2_sim_netlist.v}
+// Design      : interconnect_axi_drone_detector_0_2
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
 // Device      : xc7z020clg400-1
 // --------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CHECK_LICENSE_TYPE = "interconnect_axi_drone_detector_0_1,axi_drone_detector,{}" *) (* DowngradeIPIdentifiedWarnings = "yes" *) (* IP_DEFINITION_SOURCE = "module_ref" *) 
+(* CHECK_LICENSE_TYPE = "interconnect_axi_drone_detector_0_2,axi_drone_detector,{}" *) (* DowngradeIPIdentifiedWarnings = "yes" *) (* IP_DEFINITION_SOURCE = "module_ref" *) 
 (* X_CORE_INFO = "axi_drone_detector,Vivado 2026.1" *) 
 (* NotValidForBitStream *)
-module interconnect_axi_drone_detector_0_1
+module interconnect_axi_drone_detector_0_2
    (pdm_data_in,
     pdm_clock,
     S_AXI_ACLK,
@@ -39,7 +39,7 @@ module interconnect_axi_drone_detector_0_1
     S_AXI_RVALID,
     S_AXI_RREADY);
   input [4:0]pdm_data_in;
-  output pdm_clock;
+  output [4:0]pdm_clock;
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 S_AXI_ACLK CLK" *) (* X_INTERFACE_MODE = "slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME S_AXI_ACLK, ASSOCIATED_BUSIF S_AXI, ASSOCIATED_RESET S_AXI_ARESETN, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN interconnect_processing_system7_0_0_FCLK_CLK0, INSERT_VIP 0" *) input S_AXI_ACLK;
   (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 S_AXI_ARESETN RST" *) (* X_INTERFACE_MODE = "slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME S_AXI_ARESETN, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input S_AXI_ARESETN;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 S_AXI AWADDR" *) (* X_INTERFACE_MODE = "slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME S_AXI, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 0, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN interconnect_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0" *) input [3:0]S_AXI_AWADDR;
@@ -74,7 +74,7 @@ module interconnect_axi_drone_detector_0_1
   wire S_AXI_RREADY;
   wire S_AXI_RVALID;
   wire S_AXI_WVALID;
-  wire pdm_clock;
+  wire [4:4]\^pdm_clock ;
   wire [4:0]pdm_data_in;
 
   assign S_AXI_BRESP[1] = \<const0> ;
@@ -94,9 +94,14 @@ module interconnect_axi_drone_detector_0_1
   assign S_AXI_RRESP[1] = \<const0> ;
   assign S_AXI_RRESP[0] = \<const0> ;
   assign S_AXI_WREADY = S_AXI_AWREADY;
+  assign pdm_clock[4] = \^pdm_clock [4];
+  assign pdm_clock[3] = \^pdm_clock [4];
+  assign pdm_clock[2] = \^pdm_clock [4];
+  assign pdm_clock[1] = \^pdm_clock [4];
+  assign pdm_clock[0] = \^pdm_clock [4];
   GND GND
        (.G(\<const0> ));
-  interconnect_axi_drone_detector_0_1_axi_drone_detector inst
+  interconnect_axi_drone_detector_0_2_axi_drone_detector inst
        (.S_AXI_ACLK(S_AXI_ACLK),
         .S_AXI_ARADDR(S_AXI_ARADDR[3:2]),
         .S_AXI_ARESETN(S_AXI_ARESETN),
@@ -110,12 +115,12 @@ module interconnect_axi_drone_detector_0_1
         .S_AXI_RREADY(S_AXI_RREADY),
         .S_AXI_RVALID(S_AXI_RVALID),
         .S_AXI_WVALID(S_AXI_WVALID),
-        .pdm_clock(pdm_clock),
+        .pdm_clock(\^pdm_clock ),
         .pdm_data_in(pdm_data_in));
 endmodule
 
 (* ORIG_REF_NAME = "PL_Connector" *) 
-module interconnect_axi_drone_detector_0_1_PL_Connector
+module interconnect_axi_drone_detector_0_2_PL_Connector
    (w_drone_detected_flag,
     S_AXI_ARESETN_0,
     Q,
@@ -140,7 +145,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
   output w_best_id_flag3;
   output [3:0]\best_id_reg[3]_1 ;
   output w_best_id_flag4;
-  output pdm_clock;
+  output [0:0]pdm_clock;
   input S_AXI_ACLK;
   input S_AXI_ARESETN;
   input [4:0]pdm_data_in;
@@ -167,7 +172,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
   wire [3:0]\best_id_reg[3]_1 ;
   wire cic_ready_flag;
   wire [15:0]p_0_in;
-  wire pdm_clock;
+  wire [0:0]pdm_clock;
   wire [4:0]pdm_data_in;
   wire u_mic_correlation_n_0;
   wire u_mic_correlation_n_1;
@@ -214,7 +219,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
   wire [15:0]\w_pcm_signal[4]_11 ;
   wire w_pdm_read_flag;
 
-  interconnect_axi_drone_detector_0_1_pdm_to_pcm \Microphone_module[0].u_pdm_to_pcm 
+  interconnect_axi_drone_detector_0_2_pdm_to_pcm \Microphone_module[0].u_pdm_to_pcm 
        (.S_AXI_ACLK(S_AXI_ACLK),
         .S_AXI_ARESETN(S_AXI_ARESETN),
         .S_AXI_ARESETN_0(\Microphone_module[0].u_pdm_to_pcm_n_0 ),
@@ -233,7 +238,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .pcm_signal_out(\w_pcm_signal[0]_3 ),
         .pdm_data_in(pdm_data_in[0]),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_pdm_to_pcm_0 \Microphone_module[1].u_pdm_to_pcm 
+  interconnect_axi_drone_detector_0_2_pdm_to_pcm_0 \Microphone_module[1].u_pdm_to_pcm 
        (.E(\Microphone_module[1].u_pdm_to_pcm_n_0 ),
         .S_AXI_ACLK(S_AXI_ACLK),
         .S_AXI_ARESETN(S_AXI_ARESETN),
@@ -242,7 +247,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .\pcm_signal_out_reg[0] (S_AXI_ARESETN_0),
         .pdm_data_in(pdm_data_in[1]),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_pdm_to_pcm_1 \Microphone_module[2].u_pdm_to_pcm 
+  interconnect_axi_drone_detector_0_2_pdm_to_pcm_1 \Microphone_module[2].u_pdm_to_pcm 
        (.E(\Microphone_module[2].u_pdm_to_pcm_n_0 ),
         .S_AXI_ACLK(S_AXI_ACLK),
         .S_AXI_ARESETN(S_AXI_ARESETN),
@@ -251,7 +256,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .pcm_signal_out(\w_pcm_signal[2]_7 ),
         .pdm_data_in(pdm_data_in[2]),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_pdm_to_pcm_2 \Microphone_module[3].u_pdm_to_pcm 
+  interconnect_axi_drone_detector_0_2_pdm_to_pcm_2 \Microphone_module[3].u_pdm_to_pcm 
        (.E(\Microphone_module[3].u_pdm_to_pcm_n_0 ),
         .S_AXI_ACLK(S_AXI_ACLK),
         .S_AXI_ARESETN(S_AXI_ARESETN),
@@ -260,7 +265,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .\pcm_signal_out_reg[0] (S_AXI_ARESETN_0),
         .pdm_data_in(pdm_data_in[3]),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_pdm_to_pcm_3 \Microphone_module[4].u_pdm_to_pcm 
+  interconnect_axi_drone_detector_0_2_pdm_to_pcm_3 \Microphone_module[4].u_pdm_to_pcm 
        (.E(\Microphone_module[4].u_pdm_to_pcm_n_0 ),
         .S_AXI_ACLK(S_AXI_ACLK),
         .S_AXI_ARESETN(S_AXI_ARESETN),
@@ -269,7 +274,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .pcm_signal_out(\w_pcm_signal[4]_11 ),
         .pdm_data_in(pdm_data_in[4]),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_tdoa_correlator \tdoa_best[1].u_tdoa_correlator 
+  interconnect_axi_drone_detector_0_2_tdoa_correlator \tdoa_best[1].u_tdoa_correlator 
        (.A({u_mic_correlation_n_0,u_mic_correlation_n_1,u_mic_correlation_n_2,u_mic_correlation_n_3,u_mic_correlation_n_4,u_mic_correlation_n_5,u_mic_correlation_n_6,u_mic_correlation_n_7,u_mic_correlation_n_8,u_mic_correlation_n_9,u_mic_correlation_n_10,u_mic_correlation_n_11,u_mic_correlation_n_12,u_mic_correlation_n_13,u_mic_correlation_n_14,u_mic_correlation_n_15}),
         .E(\Microphone_module[1].u_pdm_to_pcm_n_0 ),
         .Q(Q),
@@ -287,7 +292,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .pcm_ready_flag(\w_pcm_ready_flag[1]_4 ),
         .pcm_signal_out(\w_pcm_signal[1]_5 ),
         .w_best_id_flag1(w_best_id_flag1));
-  interconnect_axi_drone_detector_0_1_tdoa_correlator_4 \tdoa_best[2].u_tdoa_correlator 
+  interconnect_axi_drone_detector_0_2_tdoa_correlator_4 \tdoa_best[2].u_tdoa_correlator 
        (.A({u_mic_correlation_n_0,u_mic_correlation_n_1,u_mic_correlation_n_2,u_mic_correlation_n_3,u_mic_correlation_n_4,u_mic_correlation_n_5,u_mic_correlation_n_6,u_mic_correlation_n_7,u_mic_correlation_n_8,u_mic_correlation_n_9,u_mic_correlation_n_10,u_mic_correlation_n_11,u_mic_correlation_n_12,u_mic_correlation_n_13,u_mic_correlation_n_14,u_mic_correlation_n_15}),
         .E(\Microphone_module[2].u_pdm_to_pcm_n_0 ),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -305,7 +310,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .pcm_ready_flag(\w_pcm_ready_flag[2]_6 ),
         .pcm_signal_out(\w_pcm_signal[2]_7 ),
         .w_best_id_flag2(w_best_id_flag2));
-  interconnect_axi_drone_detector_0_1_tdoa_correlator_5 \tdoa_best[3].u_tdoa_correlator 
+  interconnect_axi_drone_detector_0_2_tdoa_correlator_5 \tdoa_best[3].u_tdoa_correlator 
        (.A({u_mic_correlation_n_0,u_mic_correlation_n_1,u_mic_correlation_n_2,u_mic_correlation_n_3,u_mic_correlation_n_4,u_mic_correlation_n_5,u_mic_correlation_n_6,u_mic_correlation_n_7,u_mic_correlation_n_8,u_mic_correlation_n_9,u_mic_correlation_n_10,u_mic_correlation_n_11,u_mic_correlation_n_12,u_mic_correlation_n_13,u_mic_correlation_n_14,u_mic_correlation_n_15}),
         .E(\Microphone_module[3].u_pdm_to_pcm_n_0 ),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -323,7 +328,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .pcm_ready_flag(\w_pcm_ready_flag[3]_8 ),
         .pcm_signal_out(\w_pcm_signal[3]_9 ),
         .w_best_id_flag3(w_best_id_flag3));
-  interconnect_axi_drone_detector_0_1_tdoa_correlator_6 \tdoa_best[4].u_tdoa_correlator 
+  interconnect_axi_drone_detector_0_2_tdoa_correlator_6 \tdoa_best[4].u_tdoa_correlator 
        (.A({u_mic_correlation_n_0,u_mic_correlation_n_1,u_mic_correlation_n_2,u_mic_correlation_n_3,u_mic_correlation_n_4,u_mic_correlation_n_5,u_mic_correlation_n_6,u_mic_correlation_n_7,u_mic_correlation_n_8,u_mic_correlation_n_9,u_mic_correlation_n_10,u_mic_correlation_n_11,u_mic_correlation_n_12,u_mic_correlation_n_13,u_mic_correlation_n_14,u_mic_correlation_n_15}),
         .E(\Microphone_module[4].u_pdm_to_pcm_n_0 ),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -340,12 +345,12 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
         .pcm_ready_flag(\w_pcm_ready_flag[4]_10 ),
         .pcm_signal_out(\w_pcm_signal[4]_11 ),
         .w_best_id_flag4(w_best_id_flag4));
-  interconnect_axi_drone_detector_0_1_clock_divider u_clock_divider
+  interconnect_axi_drone_detector_0_2_clock_divider u_clock_divider
        (.S_AXI_ACLK(S_AXI_ACLK),
         .pdm_clock(pdm_clock),
         .pdm_read_flag_reg_0(S_AXI_ARESETN_0),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_mic_correlation u_mic_correlation
+  interconnect_axi_drone_detector_0_2_mic_correlation u_mic_correlation
        (.A({u_mic_correlation_n_0,u_mic_correlation_n_1,u_mic_correlation_n_2,u_mic_correlation_n_3,u_mic_correlation_n_4,u_mic_correlation_n_5,u_mic_correlation_n_6,u_mic_correlation_n_7,u_mic_correlation_n_8,u_mic_correlation_n_9,u_mic_correlation_n_10,u_mic_correlation_n_11,u_mic_correlation_n_12,u_mic_correlation_n_13,u_mic_correlation_n_14,u_mic_correlation_n_15}),
         .E(\w_pcm_ready_flag[0]_2 ),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -376,7 +381,7 @@ module interconnect_axi_drone_detector_0_1_PL_Connector
 endmodule
 
 (* ORIG_REF_NAME = "axi_drone_detector" *) 
-module interconnect_axi_drone_detector_0_1_axi_drone_detector
+module interconnect_axi_drone_detector_0_2_axi_drone_detector
    (pdm_clock,
     S_AXI_AWREADY,
     S_AXI_ARREADY,
@@ -392,7 +397,7 @@ module interconnect_axi_drone_detector_0_1_axi_drone_detector
     S_AXI_BREADY,
     S_AXI_ARVALID,
     S_AXI_RREADY);
-  output pdm_clock;
+  output [0:0]pdm_clock;
   output S_AXI_AWREADY;
   output S_AXI_ARREADY;
   output [21:0]S_AXI_RDATA;
@@ -427,7 +432,7 @@ module interconnect_axi_drone_detector_0_1_axi_drone_detector
   wire axi_rvalid01_out;
   wire axi_rvalid_i_1_n_0;
   wire [28:0]p_2_out;
-  wire pdm_clock;
+  wire [0:0]pdm_clock;
   wire [4:0]pdm_data_in;
   wire u_PL_Connector_n_1;
   wire [3:0]w_best_id1;
@@ -813,7 +818,7 @@ module interconnect_axi_drone_detector_0_1_axi_drone_detector
         .D(axi_rvalid_i_1_n_0),
         .Q(S_AXI_RVALID),
         .R(u_PL_Connector_n_1));
-  interconnect_axi_drone_detector_0_1_PL_Connector u_PL_Connector
+  interconnect_axi_drone_detector_0_2_PL_Connector u_PL_Connector
        (.Q(w_best_id1),
         .S_AXI_ACLK(S_AXI_ACLK),
         .S_AXI_ARESETN(S_AXI_ARESETN),
@@ -831,7 +836,7 @@ module interconnect_axi_drone_detector_0_1_axi_drone_detector
 endmodule
 
 (* ORIG_REF_NAME = "cic_decimator" *) 
-module interconnect_axi_drone_detector_0_1_cic_decimator
+module interconnect_axi_drone_detector_0_2_cic_decimator
    (cic_ready_flag,
     Q,
     \cic_signal_out_reg[0]_0 ,
@@ -4730,7 +4735,7 @@ module interconnect_axi_drone_detector_0_1_cic_decimator
 endmodule
 
 (* ORIG_REF_NAME = "cic_decimator" *) 
-module interconnect_axi_drone_detector_0_1_cic_decimator_11
+module interconnect_axi_drone_detector_0_2_cic_decimator_11
    (cic_ready_flag,
     Q,
     \integrator3_reg[0]_0 ,
@@ -8629,7 +8634,7 @@ module interconnect_axi_drone_detector_0_1_cic_decimator_11
 endmodule
 
 (* ORIG_REF_NAME = "cic_decimator" *) 
-module interconnect_axi_drone_detector_0_1_cic_decimator_13
+module interconnect_axi_drone_detector_0_2_cic_decimator_13
    (E,
     Q,
     \cic_signal_out_reg[0]_0 ,
@@ -12528,7 +12533,7 @@ module interconnect_axi_drone_detector_0_1_cic_decimator_13
 endmodule
 
 (* ORIG_REF_NAME = "cic_decimator" *) 
-module interconnect_axi_drone_detector_0_1_cic_decimator_7
+module interconnect_axi_drone_detector_0_2_cic_decimator_7
    (cic_ready_flag,
     Q,
     \integrator3_reg[0]_0 ,
@@ -16427,7 +16432,7 @@ module interconnect_axi_drone_detector_0_1_cic_decimator_7
 endmodule
 
 (* ORIG_REF_NAME = "cic_decimator" *) 
-module interconnect_axi_drone_detector_0_1_cic_decimator_9
+module interconnect_axi_drone_detector_0_2_cic_decimator_9
    (cic_ready_flag,
     Q,
     \cic_signal_out_reg[0]_0 ,
@@ -20326,13 +20331,13 @@ module interconnect_axi_drone_detector_0_1_cic_decimator_9
 endmodule
 
 (* ORIG_REF_NAME = "clock_divider" *) 
-module interconnect_axi_drone_detector_0_1_clock_divider
-   (w_pdm_read_flag,
-    pdm_clock,
+module interconnect_axi_drone_detector_0_2_clock_divider
+   (pdm_clock,
+    w_pdm_read_flag,
     pdm_read_flag_reg_0,
     S_AXI_ACLK);
+  output [0:0]pdm_clock;
   output w_pdm_read_flag;
-  output pdm_clock;
   input pdm_read_flag_reg_0;
   input S_AXI_ACLK;
 
@@ -20344,10 +20349,10 @@ module interconnect_axi_drone_detector_0_1_clock_divider
   wire \counter[3]_i_1__8_n_0 ;
   wire \counter[4]_i_1__8_n_0 ;
   wire \counter[5]_i_1__8_n_0 ;
-  wire pdm_clock;
-  wire pdm_clock_i_2_n_0;
-  wire pdm_clock_i_3_n_0;
-  wire pdm_clock_i_4_n_0;
+  wire [0:0]pdm_clock;
+  wire \pdm_clock[4]_i_2_n_0 ;
+  wire \pdm_clock[4]_i_3_n_0 ;
+  wire \pdm_clock[4]_i_4_n_0 ;
   wire pdm_read_flag_i_1_n_0;
   wire pdm_read_flag_reg_0;
   wire w_pdm_read_flag;
@@ -20374,7 +20379,7 @@ module interconnect_axi_drone_detector_0_1_clock_divider
         .I4(counter[0]),
         .I5(counter[1]),
         .O(\counter[2]_i_1__8_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair175" *) 
+  (* SOFT_HLUTNM = "soft_lutpair176" *) 
   LUT4 #(
     .INIT(16'h6AAA)) 
     \counter[3]_i_1__8 
@@ -20383,7 +20388,7 @@ module interconnect_axi_drone_detector_0_1_clock_divider
         .I2(counter[1]),
         .I3(counter[2]),
         .O(\counter[3]_i_1__8_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair176" *) 
+  (* SOFT_HLUTNM = "soft_lutpair175" *) 
   LUT5 #(
     .INIT(32'h6AAAAAAA)) 
     \counter[4]_i_1__8 
@@ -20394,14 +20399,14 @@ module interconnect_axi_drone_detector_0_1_clock_divider
         .I4(counter[3]),
         .O(\counter[4]_i_1__8_n_0 ));
   LUT6 #(
-    .INIT(64'h7FFFEFFF80000000)) 
+    .INIT(64'h6AAAAAAAAAAA8AAA)) 
     \counter[5]_i_1__8 
-       (.I0(counter[4]),
+       (.I0(counter[5]),
         .I1(counter[3]),
-        .I2(counter[1]),
-        .I3(counter[0]),
+        .I2(counter[0]),
+        .I3(counter[1]),
         .I4(counter[2]),
-        .I5(counter[5]),
+        .I5(counter[4]),
         .O(\counter[5]_i_1__8_n_0 ));
   FDRE \counter_reg[0] 
        (.C(S_AXI_ACLK),
@@ -20440,48 +20445,48 @@ module interconnect_axi_drone_detector_0_1_clock_divider
         .Q(counter[5]),
         .R(pdm_read_flag_reg_0));
   LUT4 #(
-    .INIT(16'h8F80)) 
-    pdm_clock_i_2
-       (.I0(pdm_clock_i_3_n_0),
-        .I1(counter[4]),
-        .I2(pdm_clock_i_4_n_0),
+    .INIT(16'h2F20)) 
+    \pdm_clock[4]_i_2 
+       (.I0(\pdm_clock[4]_i_3_n_0 ),
+        .I1(counter[5]),
+        .I2(\pdm_clock[4]_i_4_n_0 ),
         .I3(pdm_clock),
-        .O(pdm_clock_i_2_n_0));
+        .O(\pdm_clock[4]_i_2_n_0 ));
   (* SOFT_HLUTNM = "soft_lutpair175" *) 
   LUT5 #(
-    .INIT(32'h00000010)) 
-    pdm_clock_i_3
+    .INIT(32'h00100000)) 
+    \pdm_clock[4]_i_3 
        (.I0(counter[3]),
         .I1(counter[1]),
         .I2(counter[0]),
         .I3(counter[2]),
-        .I4(counter[5]),
-        .O(pdm_clock_i_3_n_0));
+        .I4(counter[4]),
+        .O(\pdm_clock[4]_i_3_n_0 ));
   LUT6 #(
-    .INIT(64'h0000100000000020)) 
-    pdm_clock_i_4
-       (.I0(counter[4]),
+    .INIT(64'h0000010000002000)) 
+    \pdm_clock[4]_i_4 
+       (.I0(counter[5]),
         .I1(counter[3]),
-        .I2(counter[0]),
-        .I3(counter[1]),
+        .I2(counter[1]),
+        .I3(counter[0]),
         .I4(counter[2]),
-        .I5(counter[5]),
-        .O(pdm_clock_i_4_n_0));
-  FDRE pdm_clock_reg
+        .I5(counter[4]),
+        .O(\pdm_clock[4]_i_4_n_0 ));
+  FDRE \pdm_clock_reg[4] 
        (.C(S_AXI_ACLK),
         .CE(1'b1),
-        .D(pdm_clock_i_2_n_0),
+        .D(\pdm_clock[4]_i_2_n_0 ),
         .Q(pdm_clock),
         .R(pdm_read_flag_reg_0));
   LUT6 #(
-    .INIT(64'h0010000000000000)) 
+    .INIT(64'h0000000000200000)) 
     pdm_read_flag_i_1
-       (.I0(counter[5]),
+       (.I0(counter[4]),
         .I1(counter[2]),
         .I2(counter[0]),
         .I3(counter[1]),
         .I4(counter[3]),
-        .I5(counter[4]),
+        .I5(counter[5]),
         .O(pdm_read_flag_i_1_n_0));
   FDRE pdm_read_flag_reg
        (.C(S_AXI_ACLK),
@@ -20492,7 +20497,7 @@ module interconnect_axi_drone_detector_0_1_clock_divider
 endmodule
 
 (* ORIG_REF_NAME = "dc_removal" *) 
-module interconnect_axi_drone_detector_0_1_dc_removal
+module interconnect_axi_drone_detector_0_2_dc_removal
    (pcm_ready_flag,
     \pcm_signal_out_reg[0]_0 ,
     \pcm_signal_out_reg[1]_0 ,
@@ -21659,7 +21664,7 @@ module interconnect_axi_drone_detector_0_1_dc_removal
 endmodule
 
 (* ORIG_REF_NAME = "dc_removal" *) 
-module interconnect_axi_drone_detector_0_1_dc_removal_10
+module interconnect_axi_drone_detector_0_2_dc_removal_10
    (pcm_ready_flag,
     \pcm_signal_out_reg[0]_0 ,
     \pcm_signal_out_reg[1]_0 ,
@@ -22826,7 +22831,7 @@ module interconnect_axi_drone_detector_0_1_dc_removal_10
 endmodule
 
 (* ORIG_REF_NAME = "dc_removal" *) 
-module interconnect_axi_drone_detector_0_1_dc_removal_12
+module interconnect_axi_drone_detector_0_2_dc_removal_12
    (pcm_ready_flag,
     \pcm_signal_out_reg[0]_0 ,
     \pcm_signal_out_reg[1]_0 ,
@@ -23993,7 +23998,7 @@ module interconnect_axi_drone_detector_0_1_dc_removal_12
 endmodule
 
 (* ORIG_REF_NAME = "dc_removal" *) 
-module interconnect_axi_drone_detector_0_1_dc_removal_14
+module interconnect_axi_drone_detector_0_2_dc_removal_14
    (pcm_ready_flag_reg_0,
     \pcm_signal_out_reg[0]_0 ,
     dc_removed,
@@ -25234,7 +25239,7 @@ module interconnect_axi_drone_detector_0_1_dc_removal_14
 endmodule
 
 (* ORIG_REF_NAME = "dc_removal" *) 
-module interconnect_axi_drone_detector_0_1_dc_removal_8
+module interconnect_axi_drone_detector_0_2_dc_removal_8
    (pcm_ready_flag,
     \pcm_signal_out_reg[0]_0 ,
     \pcm_signal_out_reg[1]_0 ,
@@ -26401,7 +26406,7 @@ module interconnect_axi_drone_detector_0_1_dc_removal_8
 endmodule
 
 (* ORIG_REF_NAME = "mic_correlation" *) 
-module interconnect_axi_drone_detector_0_1_mic_correlation
+module interconnect_axi_drone_detector_0_2_mic_correlation
    (A,
     drone_detected_flag_reg_0,
     drone_detected_flag_reg_1,
@@ -27955,7 +27960,7 @@ module interconnect_axi_drone_detector_0_1_mic_correlation
 endmodule
 
 (* ORIG_REF_NAME = "pdm_to_pcm" *) 
-module interconnect_axi_drone_detector_0_1_pdm_to_pcm
+module interconnect_axi_drone_detector_0_2_pdm_to_pcm
    (S_AXI_ARESETN_0,
     pcm_ready_flag,
     S_AXI_ARESETN_1,
@@ -28013,14 +28018,14 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm
   wire [0:0]pdm_data_in;
   wire w_pdm_read_flag;
 
-  interconnect_axi_drone_detector_0_1_cic_decimator_13 u_cic_decimator
+  interconnect_axi_drone_detector_0_2_cic_decimator_13 u_cic_decimator
        (.E(cic_ready_flag),
         .Q(cic_signal_out),
         .S_AXI_ACLK(S_AXI_ACLK),
         .\cic_signal_out_reg[0]_0 (pcm_ready_flag_reg),
         .pdm_data_in(pdm_data_in),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_dc_removal_14 u_dc_removal
+  interconnect_axi_drone_detector_0_2_dc_removal_14 u_dc_removal
        (.D(cic_signal_out),
         .E(cic_ready_flag),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -28056,7 +28061,7 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm
 endmodule
 
 (* ORIG_REF_NAME = "pdm_to_pcm" *) 
-module interconnect_axi_drone_detector_0_1_pdm_to_pcm_0
+module interconnect_axi_drone_detector_0_2_pdm_to_pcm_0
    (E,
     pcm_ready_flag,
     pcm_signal_out,
@@ -28085,14 +28090,14 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm_0
   wire [0:0]pdm_data_in;
   wire w_pdm_read_flag;
 
-  interconnect_axi_drone_detector_0_1_cic_decimator_11 u_cic_decimator
+  interconnect_axi_drone_detector_0_2_cic_decimator_11 u_cic_decimator
        (.Q(cic_signal_out),
         .S_AXI_ACLK(S_AXI_ACLK),
         .cic_ready_flag(cic_ready_flag),
         .\integrator3_reg[0]_0 (\pcm_signal_out_reg[0] ),
         .pdm_data_in(pdm_data_in),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_dc_removal_12 u_dc_removal
+  interconnect_axi_drone_detector_0_2_dc_removal_12 u_dc_removal
        (.D(cic_signal_out),
         .E(E),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -28119,7 +28124,7 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm_0
 endmodule
 
 (* ORIG_REF_NAME = "pdm_to_pcm" *) 
-module interconnect_axi_drone_detector_0_1_pdm_to_pcm_1
+module interconnect_axi_drone_detector_0_2_pdm_to_pcm_1
    (E,
     pcm_ready_flag,
     pcm_signal_out,
@@ -28148,14 +28153,14 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm_1
   wire [0:0]pdm_data_in;
   wire w_pdm_read_flag;
 
-  interconnect_axi_drone_detector_0_1_cic_decimator_9 u_cic_decimator
+  interconnect_axi_drone_detector_0_2_cic_decimator_9 u_cic_decimator
        (.Q(cic_signal_out),
         .S_AXI_ACLK(S_AXI_ACLK),
         .cic_ready_flag(cic_ready_flag),
         .\cic_signal_out_reg[0]_0 (pcm_ready_flag_reg),
         .pdm_data_in(pdm_data_in),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_dc_removal_10 u_dc_removal
+  interconnect_axi_drone_detector_0_2_dc_removal_10 u_dc_removal
        (.D(cic_signal_out),
         .E(E),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -28182,7 +28187,7 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm_1
 endmodule
 
 (* ORIG_REF_NAME = "pdm_to_pcm" *) 
-module interconnect_axi_drone_detector_0_1_pdm_to_pcm_2
+module interconnect_axi_drone_detector_0_2_pdm_to_pcm_2
    (E,
     pcm_ready_flag,
     pcm_signal_out,
@@ -28211,14 +28216,14 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm_2
   wire [0:0]pdm_data_in;
   wire w_pdm_read_flag;
 
-  interconnect_axi_drone_detector_0_1_cic_decimator_7 u_cic_decimator
+  interconnect_axi_drone_detector_0_2_cic_decimator_7 u_cic_decimator
        (.Q(cic_signal_out),
         .S_AXI_ACLK(S_AXI_ACLK),
         .cic_ready_flag(cic_ready_flag),
         .\integrator3_reg[0]_0 (\pcm_signal_out_reg[0] ),
         .pdm_data_in(pdm_data_in),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_dc_removal_8 u_dc_removal
+  interconnect_axi_drone_detector_0_2_dc_removal_8 u_dc_removal
        (.D(cic_signal_out),
         .E(E),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -28245,7 +28250,7 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm_2
 endmodule
 
 (* ORIG_REF_NAME = "pdm_to_pcm" *) 
-module interconnect_axi_drone_detector_0_1_pdm_to_pcm_3
+module interconnect_axi_drone_detector_0_2_pdm_to_pcm_3
    (E,
     pcm_ready_flag,
     pcm_signal_out,
@@ -28274,14 +28279,14 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm_3
   wire [0:0]pdm_data_in;
   wire w_pdm_read_flag;
 
-  interconnect_axi_drone_detector_0_1_cic_decimator u_cic_decimator
+  interconnect_axi_drone_detector_0_2_cic_decimator u_cic_decimator
        (.Q(cic_signal_out),
         .S_AXI_ACLK(S_AXI_ACLK),
         .cic_ready_flag(cic_ready_flag),
         .\cic_signal_out_reg[0]_0 (pcm_ready_flag_reg),
         .pdm_data_in(pdm_data_in),
         .w_pdm_read_flag(w_pdm_read_flag));
-  interconnect_axi_drone_detector_0_1_dc_removal u_dc_removal
+  interconnect_axi_drone_detector_0_2_dc_removal u_dc_removal
        (.D(cic_signal_out),
         .E(E),
         .S_AXI_ACLK(S_AXI_ACLK),
@@ -28308,7 +28313,7 @@ module interconnect_axi_drone_detector_0_1_pdm_to_pcm_3
 endmodule
 
 (* ORIG_REF_NAME = "tdoa_correlator" *) 
-module interconnect_axi_drone_detector_0_1_tdoa_correlator
+module interconnect_axi_drone_detector_0_2_tdoa_correlator
    (w_best_id_flag1,
     Q,
     p_1_out__4_0,
@@ -37487,7 +37492,7 @@ module interconnect_axi_drone_detector_0_1_tdoa_correlator
 endmodule
 
 (* ORIG_REF_NAME = "tdoa_correlator" *) 
-module interconnect_axi_drone_detector_0_1_tdoa_correlator_4
+module interconnect_axi_drone_detector_0_2_tdoa_correlator_4
    (w_best_id_flag2,
     \best_id_reg[3]_0 ,
     p_1_out__5_0,
@@ -46666,7 +46671,7 @@ module interconnect_axi_drone_detector_0_1_tdoa_correlator_4
 endmodule
 
 (* ORIG_REF_NAME = "tdoa_correlator" *) 
-module interconnect_axi_drone_detector_0_1_tdoa_correlator_5
+module interconnect_axi_drone_detector_0_2_tdoa_correlator_5
    (S_AXI_ARESETN_0,
     w_best_id_flag3,
     \best_id_reg[3]_0 ,
@@ -55844,13 +55849,13 @@ module interconnect_axi_drone_detector_0_1_tdoa_correlator_5
         .O(p_1_out_i_9__1_n_0));
   LUT1 #(
     .INIT(2'h1)) 
-    pdm_clock_i_1
+    \pdm_clock[4]_i_1 
        (.I0(S_AXI_ARESETN),
         .O(S_AXI_ARESETN_0));
 endmodule
 
 (* ORIG_REF_NAME = "tdoa_correlator" *) 
-module interconnect_axi_drone_detector_0_1_tdoa_correlator_6
+module interconnect_axi_drone_detector_0_2_tdoa_correlator_6
    (w_best_id_flag4,
     \best_id_reg[3]_0 ,
     p_1_out__7_0,

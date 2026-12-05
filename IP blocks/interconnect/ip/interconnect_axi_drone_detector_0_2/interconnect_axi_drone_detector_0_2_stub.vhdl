@@ -2,21 +2,21 @@
 -- Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
--- Date        : Tue Nov 24 07:04:31 2026
+-- Date        : Thu Nov 26 07:51:40 2026
 -- Host        : FPGA-MONSTER running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode synth_stub {/home/rytis/Documents/GitHub/Acoustic-drone-detection-system/IP
---               blocks/interconnect/ip/interconnect_axi_drone_detector_0_1/interconnect_axi_drone_detector_0_1_stub.vhdl}
--- Design      : interconnect_axi_drone_detector_0_1
+--               blocks/interconnect/ip/interconnect_axi_drone_detector_0_2/interconnect_axi_drone_detector_0_2_stub.vhdl}
+-- Design      : interconnect_axi_drone_detector_0_2
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z020clg400-1
 -- --------------------------------------------------------------------------------
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
-entity interconnect_axi_drone_detector_0_1 is
+entity interconnect_axi_drone_detector_0_2 is
   Port ( 
     pdm_data_in : in STD_LOGIC_VECTOR ( 4 downto 0 );
-    pdm_clock : out STD_LOGIC;
+    pdm_clock : out STD_LOGIC_VECTOR ( 4 downto 0 );
     S_AXI_ACLK : in STD_LOGIC;
     S_AXI_ARESETN : in STD_LOGIC;
     S_AXI_AWADDR : in STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -39,20 +39,20 @@ entity interconnect_axi_drone_detector_0_1 is
   );
 
   attribute CHECK_LICENSE_TYPE : string;
-  attribute CHECK_LICENSE_TYPE of interconnect_axi_drone_detector_0_1 : entity is "interconnect_axi_drone_detector_0_1,axi_drone_detector,{}";
+  attribute CHECK_LICENSE_TYPE of interconnect_axi_drone_detector_0_2 : entity is "interconnect_axi_drone_detector_0_2,axi_drone_detector,{}";
   attribute CORE_GENERATION_INFO : string;
-  attribute CORE_GENERATION_INFO of interconnect_axi_drone_detector_0_1 : entity is "interconnect_axi_drone_detector_0_1,axi_drone_detector,{x_ipProduct=Vivado 2026.1,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=axi_drone_detector,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}";
+  attribute CORE_GENERATION_INFO of interconnect_axi_drone_detector_0_2 : entity is "interconnect_axi_drone_detector_0_2,axi_drone_detector,{x_ipProduct=Vivado 2026.1,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=axi_drone_detector,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}";
   attribute DowngradeIPIdentifiedWarnings : string;
-  attribute DowngradeIPIdentifiedWarnings of interconnect_axi_drone_detector_0_1 : entity is "yes";
+  attribute DowngradeIPIdentifiedWarnings of interconnect_axi_drone_detector_0_2 : entity is "yes";
   attribute IP_DEFINITION_SOURCE : string;
-  attribute IP_DEFINITION_SOURCE of interconnect_axi_drone_detector_0_1 : entity is "module_ref";
-end interconnect_axi_drone_detector_0_1;
+  attribute IP_DEFINITION_SOURCE of interconnect_axi_drone_detector_0_2 : entity is "module_ref";
+end interconnect_axi_drone_detector_0_2;
 
-architecture stub of interconnect_axi_drone_detector_0_1 is
+architecture stub of interconnect_axi_drone_detector_0_2 is
   attribute syn_black_box : boolean;
   attribute black_box_pad_pin : string;
   attribute syn_black_box of stub : architecture is true;
-  attribute black_box_pad_pin of stub : architecture is "pdm_data_in[4:0],pdm_clock,S_AXI_ACLK,S_AXI_ARESETN,S_AXI_AWADDR[3:0],S_AXI_AWVALID,S_AXI_AWREADY,S_AXI_WDATA[31:0],S_AXI_WSTRB[3:0],S_AXI_WVALID,S_AXI_WREADY,S_AXI_BRESP[1:0],S_AXI_BVALID,S_AXI_BREADY,S_AXI_ARADDR[3:0],S_AXI_ARVALID,S_AXI_ARREADY,S_AXI_RDATA[31:0],S_AXI_RRESP[1:0],S_AXI_RVALID,S_AXI_RREADY";
+  attribute black_box_pad_pin of stub : architecture is "pdm_data_in[4:0],pdm_clock[4:0],S_AXI_ACLK,S_AXI_ARESETN,S_AXI_AWADDR[3:0],S_AXI_AWVALID,S_AXI_AWREADY,S_AXI_WDATA[31:0],S_AXI_WSTRB[3:0],S_AXI_WVALID,S_AXI_WREADY,S_AXI_BRESP[1:0],S_AXI_BVALID,S_AXI_BREADY,S_AXI_ARADDR[3:0],S_AXI_ARVALID,S_AXI_ARREADY,S_AXI_RDATA[31:0],S_AXI_RRESP[1:0],S_AXI_RVALID,S_AXI_RREADY";
   attribute X_INTERFACE_INFO : string;
   attribute X_INTERFACE_INFO of S_AXI_ACLK : signal is "xilinx.com:signal:clock:1.0 S_AXI_ACLK CLK";
   attribute X_INTERFACE_MODE : string;

@@ -98,7 +98,7 @@ module interconnect_sv (
   (* X_INTERFACE_IGNORE = "true" *)
   input wire [4:0] pdm_data_in_0,
   (* X_INTERFACE_IGNORE = "true" *)
-  output wire pdm_clock_0
+  output wire [4:0] pdm_clock_0
 );
 
   interconnect inst (

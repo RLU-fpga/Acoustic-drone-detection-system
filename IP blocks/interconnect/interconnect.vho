@@ -75,7 +75,7 @@ COMPONENT interconnect
     FIXED_IO_ps_clk : INOUT STD_LOGIC;
     FIXED_IO_ps_porb : INOUT STD_LOGIC;
     pdm_data_in_0 : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
-    pdm_clock_0 : OUT STD_LOGIC
+    pdm_clock_0 : OUT STD_LOGIC_VECTOR(4 DOWNTO 0)
   );
 END COMPONENT;
 -- COMP_TAG_END ------  End cut for COMPONENT Declaration  ------

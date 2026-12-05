@@ -2,7 +2,7 @@
 //Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
-//Date        : Tue Nov 24 07:03:45 2026
+//Date        : Thu Nov 26 07:51:14 2026
 //Host        : FPGA-MONSTER running 64-bit Ubuntu 26.04.1 LTS
 //Command     : generate_target interconnect_wrapper.bd
 //Design      : interconnect_wrapper
@@ -55,7 +55,7 @@ module interconnect_wrapper
   inout FIXED_IO_ps_clk;
   inout FIXED_IO_ps_porb;
   inout FIXED_IO_ps_srstb;
-  output pdm_clock_0;
+  output [4:0]pdm_clock_0;
   input [4:0]pdm_data_in_0;
 
   wire [14:0]DDR_addr;
@@ -79,7 +79,7 @@ module interconnect_wrapper
   wire FIXED_IO_ps_clk;
   wire FIXED_IO_ps_porb;
   wire FIXED_IO_ps_srstb;
-  wire pdm_clock_0;
+  wire [4:0]pdm_clock_0;
   wire [4:0]pdm_data_in_0;
 
   interconnect interconnect_i

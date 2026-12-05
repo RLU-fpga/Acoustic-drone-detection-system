@@ -5,7 +5,7 @@ module clock_divider(
         input wire clock_100m, // Main clock 100MHz
         input wire reset,
         
-        output reg pdm_clock, //Pdm clock 2.78MHz
+        output reg [4:0] pdm_clock, //Pdm clock 2.78MHz
         output reg pdm_read_flag // Flag for CIC to read.
         
     );
@@ -25,7 +25,7 @@ module clock_divider(
     
         if (reset) begin // Reset signal resets values to zero
             
-            pdm_clock <= 1'b0;
+            pdm_clock <= 5'b00000;
             pdm_read_flag <= 1'b0;
             counter <= 6'd0;
             
@@ -39,13 +39,13 @@ module clock_divider(
             
             if (counter == 6'd17) begin // After 18 cycles pdm_clock becomes High
             
-                pdm_clock <= 1'b1;
+                pdm_clock <= 5'b11111;
                 
             end
             
             else if (counter == 6'd35) begin // After 18 more cycles pdm_clock becomes Low
             
-                pdm_clock <= 1'b0;
+                pdm_clock <= 5'b00000;
                 
                 counter <= 6'd0;
             

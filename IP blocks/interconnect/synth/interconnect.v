@@ -2,7 +2,7 @@
 //Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
-//Date        : Tue Nov 24 07:03:45 2026
+//Date        : Thu Nov 26 07:51:13 2026
 //Host        : FPGA-MONSTER running 64-bit Ubuntu 26.04.1 LTS
 //Command     : generate_target interconnect.bd
 //Design      : interconnect
@@ -56,7 +56,7 @@ module interconnect
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_CLK" *) inout FIXED_IO_ps_clk;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_PORB" *) inout FIXED_IO_ps_porb;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_SRSTB" *) inout FIXED_IO_ps_srstb;
-  output pdm_clock_0;
+  output [4:0]pdm_clock_0;
   input [4:0]pdm_data_in_0;
 
   wire [14:0]DDR_addr;
@@ -97,7 +97,7 @@ module interconnect
   wire axi_smc_M00_AXI_WREADY;
   wire [3:0]axi_smc_M00_AXI_WSTRB;
   wire axi_smc_M00_AXI_WVALID;
-  wire pdm_clock_0;
+  wire [4:0]pdm_clock_0;
   wire [4:0]pdm_data_in_0;
   wire processing_system7_0_FCLK_CLK0;
   wire processing_system7_0_FCLK_RESET0_N;
@@ -141,7 +141,7 @@ module interconnect
   wire processing_system7_0_M_AXI_GP0_WVALID;
   wire [0:0]rst_ps7_0_100M_peripheral_aresetn;
 
-  interconnect_axi_drone_detector_0_1 axi_drone_detector_0
+  interconnect_axi_drone_detector_0_2 axi_drone_detector_0
        (.S_AXI_ACLK(processing_system7_0_FCLK_CLK0),
         .S_AXI_ARADDR(axi_smc_M00_AXI_ARADDR),
         .S_AXI_ARESETN(rst_ps7_0_100M_peripheral_aresetn),

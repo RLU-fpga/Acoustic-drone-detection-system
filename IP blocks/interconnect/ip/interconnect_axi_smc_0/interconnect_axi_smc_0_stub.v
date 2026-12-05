@@ -2,10 +2,10 @@
 // Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
-// Date        : Tue Nov 24 07:04:32 2026
+// Date        : Tue Nov 24 07:04:31 2026
 // Host        : FPGA-MONSTER running 64-bit Ubuntu 26.04.1 LTS
-// Command     : write_verilog -force -mode synth_stub {/home/rytis/Documents/GitHub/Acoustic-drone-detection-system/IP
-//               blocks/interconnect/ip/interconnect_axi_smc_0/interconnect_axi_smc_0_stub.v}
+// Command     : write_verilog -force -mode synth_stub -rename_top interconnect_axi_smc_0 -prefix
+//               interconnect_axi_smc_0_ interconnect_axi_smc_0_stub.v
 // Design      : interconnect_axi_smc_0
 // Purpose     : Stub declaration of top-level module interface
 // Device      : xc7z020clg400-1

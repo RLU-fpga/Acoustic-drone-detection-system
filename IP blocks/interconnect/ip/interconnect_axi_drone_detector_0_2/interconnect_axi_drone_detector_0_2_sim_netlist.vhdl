@@ -2,11 +2,11 @@
 -- Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
--- Date        : Tue Nov 24 07:04:31 2026
+-- Date        : Thu Nov 26 07:51:40 2026
 -- Host        : FPGA-MONSTER running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim {/home/rytis/Documents/GitHub/Acoustic-drone-detection-system/IP
---               blocks/interconnect/ip/interconnect_axi_drone_detector_0_1/interconnect_axi_drone_detector_0_1_sim_netlist.vhdl}
--- Design      : interconnect_axi_drone_detector_0_1
+--               blocks/interconnect/ip/interconnect_axi_drone_detector_0_2/interconnect_axi_drone_detector_0_2_sim_netlist.vhdl}
+-- Design      : interconnect_axi_drone_detector_0_2
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
 -- Device      : xc7z020clg400-1
@@ -15,7 +15,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_cic_decimator is
+entity interconnect_axi_drone_detector_0_2_cic_decimator is
   port (
     cic_ready_flag : out STD_LOGIC;
     Q : out STD_LOGIC_VECTOR ( 23 downto 0 );
@@ -25,10 +25,10 @@ entity interconnect_axi_drone_detector_0_1_cic_decimator is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_cic_decimator : entity is "cic_decimator";
-end interconnect_axi_drone_detector_0_1_cic_decimator;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_cic_decimator : entity is "cic_decimator";
+end interconnect_axi_drone_detector_0_2_cic_decimator;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_cic_decimator is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_cic_decimator is
   signal \cic_ready_flag_i_1__3_n_0\ : STD_LOGIC;
   signal \cic_ready_flag_i_2__3_n_0\ : STD_LOGIC;
   signal \comb3_diff_carry__0_i_1__3_n_0\ : STD_LOGIC;
@@ -5566,7 +5566,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_cic_decimator_11 is
+entity interconnect_axi_drone_detector_0_2_cic_decimator_11 is
   port (
     cic_ready_flag : out STD_LOGIC;
     Q : out STD_LOGIC_VECTOR ( 23 downto 0 );
@@ -5576,10 +5576,10 @@ entity interconnect_axi_drone_detector_0_1_cic_decimator_11 is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_cic_decimator_11 : entity is "cic_decimator";
-end interconnect_axi_drone_detector_0_1_cic_decimator_11;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_cic_decimator_11 : entity is "cic_decimator";
+end interconnect_axi_drone_detector_0_2_cic_decimator_11;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_cic_decimator_11 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_cic_decimator_11 is
   signal \cic_ready_flag_i_1__0_n_0\ : STD_LOGIC;
   signal \cic_ready_flag_i_2__0_n_0\ : STD_LOGIC;
   signal \comb3_diff_carry__0_i_1__0_n_0\ : STD_LOGIC;
@@ -11117,7 +11117,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_cic_decimator_13 is
+entity interconnect_axi_drone_detector_0_2_cic_decimator_13 is
   port (
     E : out STD_LOGIC_VECTOR ( 0 to 0 );
     Q : out STD_LOGIC_VECTOR ( 23 downto 0 );
@@ -11127,10 +11127,10 @@ entity interconnect_axi_drone_detector_0_1_cic_decimator_13 is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_cic_decimator_13 : entity is "cic_decimator";
-end interconnect_axi_drone_detector_0_1_cic_decimator_13;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_cic_decimator_13 : entity is "cic_decimator";
+end interconnect_axi_drone_detector_0_2_cic_decimator_13;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_cic_decimator_13 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_cic_decimator_13 is
   signal cic_ready_flag_i_1_n_0 : STD_LOGIC;
   signal cic_ready_flag_i_2_n_0 : STD_LOGIC;
   signal \comb3_diff_carry__0_i_1_n_0\ : STD_LOGIC;
@@ -16668,7 +16668,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_cic_decimator_7 is
+entity interconnect_axi_drone_detector_0_2_cic_decimator_7 is
   port (
     cic_ready_flag : out STD_LOGIC;
     Q : out STD_LOGIC_VECTOR ( 23 downto 0 );
@@ -16678,10 +16678,10 @@ entity interconnect_axi_drone_detector_0_1_cic_decimator_7 is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_cic_decimator_7 : entity is "cic_decimator";
-end interconnect_axi_drone_detector_0_1_cic_decimator_7;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_cic_decimator_7 : entity is "cic_decimator";
+end interconnect_axi_drone_detector_0_2_cic_decimator_7;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_cic_decimator_7 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_cic_decimator_7 is
   signal \cic_ready_flag_i_1__2_n_0\ : STD_LOGIC;
   signal \cic_ready_flag_i_2__2_n_0\ : STD_LOGIC;
   signal \comb3_diff_carry__0_i_1__2_n_0\ : STD_LOGIC;
@@ -22219,7 +22219,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_cic_decimator_9 is
+entity interconnect_axi_drone_detector_0_2_cic_decimator_9 is
   port (
     cic_ready_flag : out STD_LOGIC;
     Q : out STD_LOGIC_VECTOR ( 23 downto 0 );
@@ -22229,10 +22229,10 @@ entity interconnect_axi_drone_detector_0_1_cic_decimator_9 is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_cic_decimator_9 : entity is "cic_decimator";
-end interconnect_axi_drone_detector_0_1_cic_decimator_9;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_cic_decimator_9 : entity is "cic_decimator";
+end interconnect_axi_drone_detector_0_2_cic_decimator_9;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_cic_decimator_9 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_cic_decimator_9 is
   signal \cic_ready_flag_i_1__1_n_0\ : STD_LOGIC;
   signal \cic_ready_flag_i_2__1_n_0\ : STD_LOGIC;
   signal \comb3_diff_carry__0_i_1__1_n_0\ : STD_LOGIC;
@@ -27770,18 +27770,18 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_clock_divider is
+entity interconnect_axi_drone_detector_0_2_clock_divider is
   port (
+    pdm_clock : out STD_LOGIC_VECTOR ( 0 to 0 );
     w_pdm_read_flag : out STD_LOGIC;
-    pdm_clock : out STD_LOGIC;
     pdm_read_flag_reg_0 : in STD_LOGIC;
     S_AXI_ACLK : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_clock_divider : entity is "clock_divider";
-end interconnect_axi_drone_detector_0_1_clock_divider;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_clock_divider : entity is "clock_divider";
+end interconnect_axi_drone_detector_0_2_clock_divider;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_clock_divider is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_clock_divider is
   signal counter : STD_LOGIC_VECTOR ( 5 downto 0 );
   signal \counter[0]_i_1__8_n_0\ : STD_LOGIC;
   signal \counter[1]_i_1__8_n_0\ : STD_LOGIC;
@@ -27789,18 +27789,18 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_1_clock_divider is
   signal \counter[3]_i_1__8_n_0\ : STD_LOGIC;
   signal \counter[4]_i_1__8_n_0\ : STD_LOGIC;
   signal \counter[5]_i_1__8_n_0\ : STD_LOGIC;
-  signal \^pdm_clock\ : STD_LOGIC;
-  signal pdm_clock_i_2_n_0 : STD_LOGIC;
-  signal pdm_clock_i_3_n_0 : STD_LOGIC;
-  signal pdm_clock_i_4_n_0 : STD_LOGIC;
+  signal \^pdm_clock\ : STD_LOGIC_VECTOR ( 0 to 0 );
+  signal \pdm_clock[4]_i_2_n_0\ : STD_LOGIC;
+  signal \pdm_clock[4]_i_3_n_0\ : STD_LOGIC;
+  signal \pdm_clock[4]_i_4_n_0\ : STD_LOGIC;
   signal pdm_read_flag_i_1_n_0 : STD_LOGIC;
   attribute SOFT_HLUTNM : string;
   attribute SOFT_HLUTNM of \counter[1]_i_1__8\ : label is "soft_lutpair176";
-  attribute SOFT_HLUTNM of \counter[3]_i_1__8\ : label is "soft_lutpair175";
-  attribute SOFT_HLUTNM of \counter[4]_i_1__8\ : label is "soft_lutpair176";
-  attribute SOFT_HLUTNM of pdm_clock_i_3 : label is "soft_lutpair175";
+  attribute SOFT_HLUTNM of \counter[3]_i_1__8\ : label is "soft_lutpair176";
+  attribute SOFT_HLUTNM of \counter[4]_i_1__8\ : label is "soft_lutpair175";
+  attribute SOFT_HLUTNM of \pdm_clock[4]_i_3\ : label is "soft_lutpair175";
 begin
-  pdm_clock <= \^pdm_clock\;
+  pdm_clock(0) <= \^pdm_clock\(0);
 \counter[0]_i_1__8\: unisim.vcomponents.LUT1
     generic map(
       INIT => X"1"
@@ -27856,15 +27856,15 @@ begin
     );
 \counter[5]_i_1__8\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"7FFFEFFF80000000"
+      INIT => X"6AAAAAAAAAAA8AAA"
     )
         port map (
-      I0 => counter(4),
+      I0 => counter(5),
       I1 => counter(3),
-      I2 => counter(1),
-      I3 => counter(0),
+      I2 => counter(0),
+      I3 => counter(1),
       I4 => counter(2),
-      I5 => counter(5),
+      I5 => counter(4),
       O => \counter[5]_i_1__8_n_0\
     );
 \counter_reg[0]\: unisim.vcomponents.FDRE
@@ -27915,61 +27915,61 @@ begin
       Q => counter(5),
       R => pdm_read_flag_reg_0
     );
-pdm_clock_i_2: unisim.vcomponents.LUT4
+\pdm_clock[4]_i_2\: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"8F80"
+      INIT => X"2F20"
     )
         port map (
-      I0 => pdm_clock_i_3_n_0,
-      I1 => counter(4),
-      I2 => pdm_clock_i_4_n_0,
-      I3 => \^pdm_clock\,
-      O => pdm_clock_i_2_n_0
+      I0 => \pdm_clock[4]_i_3_n_0\,
+      I1 => counter(5),
+      I2 => \pdm_clock[4]_i_4_n_0\,
+      I3 => \^pdm_clock\(0),
+      O => \pdm_clock[4]_i_2_n_0\
     );
-pdm_clock_i_3: unisim.vcomponents.LUT5
+\pdm_clock[4]_i_3\: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"00000010"
+      INIT => X"00100000"
     )
         port map (
       I0 => counter(3),
       I1 => counter(1),
       I2 => counter(0),
       I3 => counter(2),
-      I4 => counter(5),
-      O => pdm_clock_i_3_n_0
+      I4 => counter(4),
+      O => \pdm_clock[4]_i_3_n_0\
     );
-pdm_clock_i_4: unisim.vcomponents.LUT6
+\pdm_clock[4]_i_4\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"0000100000000020"
+      INIT => X"0000010000002000"
     )
         port map (
-      I0 => counter(4),
+      I0 => counter(5),
       I1 => counter(3),
-      I2 => counter(0),
-      I3 => counter(1),
+      I2 => counter(1),
+      I3 => counter(0),
       I4 => counter(2),
-      I5 => counter(5),
-      O => pdm_clock_i_4_n_0
+      I5 => counter(4),
+      O => \pdm_clock[4]_i_4_n_0\
     );
-pdm_clock_reg: unisim.vcomponents.FDRE
+\pdm_clock_reg[4]\: unisim.vcomponents.FDRE
      port map (
       C => S_AXI_ACLK,
       CE => '1',
-      D => pdm_clock_i_2_n_0,
-      Q => \^pdm_clock\,
+      D => \pdm_clock[4]_i_2_n_0\,
+      Q => \^pdm_clock\(0),
       R => pdm_read_flag_reg_0
     );
 pdm_read_flag_i_1: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"0010000000000000"
+      INIT => X"0000000000200000"
     )
         port map (
-      I0 => counter(5),
+      I0 => counter(4),
       I1 => counter(2),
       I2 => counter(0),
       I3 => counter(1),
       I4 => counter(3),
-      I5 => counter(4),
+      I5 => counter(5),
       O => pdm_read_flag_i_1_n_0
     );
 pdm_read_flag_reg: unisim.vcomponents.FDRE
@@ -27985,7 +27985,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_dc_removal is
+entity interconnect_axi_drone_detector_0_2_dc_removal is
   port (
     pcm_ready_flag : out STD_LOGIC;
     \pcm_signal_out_reg[0]_0\ : out STD_LOGIC;
@@ -28012,10 +28012,10 @@ entity interconnect_axi_drone_detector_0_1_dc_removal is
     D : in STD_LOGIC_VECTOR ( 23 downto 0 )
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_dc_removal : entity is "dc_removal";
-end interconnect_axi_drone_detector_0_1_dc_removal;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_dc_removal : entity is "dc_removal";
+end interconnect_axi_drone_detector_0_2_dc_removal;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_dc_removal is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_dc_removal is
   signal \dc_removed__2_carry__0_i_10__3_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_11__3_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_12__3_n_0\ : STD_LOGIC;
@@ -29539,7 +29539,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_dc_removal_10 is
+entity interconnect_axi_drone_detector_0_2_dc_removal_10 is
   port (
     pcm_ready_flag : out STD_LOGIC;
     \pcm_signal_out_reg[0]_0\ : out STD_LOGIC;
@@ -29566,10 +29566,10 @@ entity interconnect_axi_drone_detector_0_1_dc_removal_10 is
     D : in STD_LOGIC_VECTOR ( 23 downto 0 )
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_dc_removal_10 : entity is "dc_removal";
-end interconnect_axi_drone_detector_0_1_dc_removal_10;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_dc_removal_10 : entity is "dc_removal";
+end interconnect_axi_drone_detector_0_2_dc_removal_10;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_dc_removal_10 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_dc_removal_10 is
   signal \dc_removed__2_carry__0_i_10__1_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_11__1_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_12__1_n_0\ : STD_LOGIC;
@@ -31093,7 +31093,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_dc_removal_12 is
+entity interconnect_axi_drone_detector_0_2_dc_removal_12 is
   port (
     pcm_ready_flag : out STD_LOGIC;
     \pcm_signal_out_reg[0]_0\ : out STD_LOGIC;
@@ -31120,10 +31120,10 @@ entity interconnect_axi_drone_detector_0_1_dc_removal_12 is
     D : in STD_LOGIC_VECTOR ( 23 downto 0 )
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_dc_removal_12 : entity is "dc_removal";
-end interconnect_axi_drone_detector_0_1_dc_removal_12;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_dc_removal_12 : entity is "dc_removal";
+end interconnect_axi_drone_detector_0_2_dc_removal_12;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_dc_removal_12 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_dc_removal_12 is
   signal \dc_removed__2_carry__0_i_10__0_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_11__0_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_12__0_n_0\ : STD_LOGIC;
@@ -32647,7 +32647,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_dc_removal_14 is
+entity interconnect_axi_drone_detector_0_2_dc_removal_14 is
   port (
     pcm_ready_flag_reg_0 : out STD_LOGIC;
     \pcm_signal_out_reg[0]_0\ : out STD_LOGIC;
@@ -32683,10 +32683,10 @@ entity interconnect_axi_drone_detector_0_1_dc_removal_14 is
     D : in STD_LOGIC_VECTOR ( 23 downto 0 )
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_dc_removal_14 : entity is "dc_removal";
-end interconnect_axi_drone_detector_0_1_dc_removal_14;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_dc_removal_14 : entity is "dc_removal";
+end interconnect_axi_drone_detector_0_2_dc_removal_14;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_dc_removal_14 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_dc_removal_14 is
   signal \^dc_removed\ : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal \dc_removed__2_carry__0_i_10_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_11_n_0\ : STD_LOGIC;
@@ -34283,7 +34283,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_dc_removal_8 is
+entity interconnect_axi_drone_detector_0_2_dc_removal_8 is
   port (
     pcm_ready_flag : out STD_LOGIC;
     \pcm_signal_out_reg[0]_0\ : out STD_LOGIC;
@@ -34310,10 +34310,10 @@ entity interconnect_axi_drone_detector_0_1_dc_removal_8 is
     D : in STD_LOGIC_VECTOR ( 23 downto 0 )
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_dc_removal_8 : entity is "dc_removal";
-end interconnect_axi_drone_detector_0_1_dc_removal_8;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_dc_removal_8 : entity is "dc_removal";
+end interconnect_axi_drone_detector_0_2_dc_removal_8;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_dc_removal_8 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_dc_removal_8 is
   signal \dc_removed__2_carry__0_i_10__2_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_11__2_n_0\ : STD_LOGIC;
   signal \dc_removed__2_carry__0_i_12__2_n_0\ : STD_LOGIC;
@@ -35837,7 +35837,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_mic_correlation is
+entity interconnect_axi_drone_detector_0_2_mic_correlation is
   port (
     A : out STD_LOGIC_VECTOR ( 15 downto 0 );
     drone_detected_flag_reg_0 : out STD_LOGIC;
@@ -35868,10 +35868,10 @@ entity interconnect_axi_drone_detector_0_1_mic_correlation is
     accumulator_8_reg_1 : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_mic_correlation : entity is "mic_correlation";
-end interconnect_axi_drone_detector_0_1_mic_correlation;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_mic_correlation : entity is "mic_correlation";
+end interconnect_axi_drone_detector_0_2_mic_correlation;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_mic_correlation is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_mic_correlation is
   signal \^a\ : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal accumulator_02 : STD_LOGIC;
   signal accumulator_0_reg_i_1_n_0 : STD_LOGIC;
@@ -37861,7 +37861,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_tdoa_correlator is
+entity interconnect_axi_drone_detector_0_2_tdoa_correlator is
   port (
     w_best_id_flag1 : out STD_LOGIC;
     Q : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -37882,10 +37882,10 @@ entity interconnect_axi_drone_detector_0_1_tdoa_correlator is
     \counter_reg[1]_0\ : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_tdoa_correlator : entity is "tdoa_correlator";
-end interconnect_axi_drone_detector_0_1_tdoa_correlator;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_tdoa_correlator : entity is "tdoa_correlator";
+end interconnect_axi_drone_detector_0_2_tdoa_correlator;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_tdoa_correlator is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator is
   signal C : STD_LOGIC_VECTOR ( 39 downto 0 );
   signal CEC : STD_LOGIC;
   signal \accumulator_reg[0]_12\ : STD_LOGIC_VECTOR ( 39 downto 0 );
@@ -50889,7 +50889,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_tdoa_correlator_4 is
+entity interconnect_axi_drone_detector_0_2_tdoa_correlator_4 is
   port (
     w_best_id_flag2 : out STD_LOGIC;
     \best_id_reg[3]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -50910,10 +50910,10 @@ entity interconnect_axi_drone_detector_0_1_tdoa_correlator_4 is
     \counter_reg[1]_0\ : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_tdoa_correlator_4 : entity is "tdoa_correlator";
-end interconnect_axi_drone_detector_0_1_tdoa_correlator_4;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_tdoa_correlator_4 : entity is "tdoa_correlator";
+end interconnect_axi_drone_detector_0_2_tdoa_correlator_4;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_tdoa_correlator_4 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator_4 is
   signal C : STD_LOGIC_VECTOR ( 39 downto 0 );
   signal CEC : STD_LOGIC;
   signal \accumulator_reg[0]_26\ : STD_LOGIC_VECTOR ( 39 downto 0 );
@@ -63917,7 +63917,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_tdoa_correlator_5 is
+entity interconnect_axi_drone_detector_0_2_tdoa_correlator_5 is
   port (
     S_AXI_ARESETN_0 : out STD_LOGIC;
     w_best_id_flag3 : out STD_LOGIC;
@@ -63938,10 +63938,10 @@ entity interconnect_axi_drone_detector_0_1_tdoa_correlator_5 is
     \counter_reg[1]_0\ : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_tdoa_correlator_5 : entity is "tdoa_correlator";
-end interconnect_axi_drone_detector_0_1_tdoa_correlator_5;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_tdoa_correlator_5 : entity is "tdoa_correlator";
+end interconnect_axi_drone_detector_0_2_tdoa_correlator_5;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_tdoa_correlator_5 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator_5 is
   signal C : STD_LOGIC_VECTOR ( 39 downto 0 );
   signal CEC : STD_LOGIC;
   signal \^s_axi_aresetn_0\ : STD_LOGIC;
@@ -76942,7 +76942,7 @@ p_1_out: unisim.vcomponents.DSP48E1
       I1 => \p_1_out__7_2\,
       O => \p_1_out_i_9__1_n_0\
     );
-pdm_clock_i_1: unisim.vcomponents.LUT1
+\pdm_clock[4]_i_1\: unisim.vcomponents.LUT1
     generic map(
       INIT => X"1"
     )
@@ -76955,7 +76955,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_tdoa_correlator_6 is
+entity interconnect_axi_drone_detector_0_2_tdoa_correlator_6 is
   port (
     w_best_id_flag4 : out STD_LOGIC;
     \best_id_reg[3]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -76975,10 +76975,10 @@ entity interconnect_axi_drone_detector_0_1_tdoa_correlator_6 is
     \counter_reg[1]_0\ : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_tdoa_correlator_6 : entity is "tdoa_correlator";
-end interconnect_axi_drone_detector_0_1_tdoa_correlator_6;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_tdoa_correlator_6 : entity is "tdoa_correlator";
+end interconnect_axi_drone_detector_0_2_tdoa_correlator_6;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_tdoa_correlator_6 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator_6 is
   signal C : STD_LOGIC_VECTOR ( 39 downto 0 );
   signal CEC : STD_LOGIC;
   signal \accumulator_reg[0]_54\ : STD_LOGIC_VECTOR ( 39 downto 0 );
@@ -89982,7 +89982,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_pdm_to_pcm is
+entity interconnect_axi_drone_detector_0_2_pdm_to_pcm is
   port (
     S_AXI_ARESETN_0 : out STD_LOGIC;
     pcm_ready_flag : out STD_LOGIC;
@@ -90004,15 +90004,15 @@ entity interconnect_axi_drone_detector_0_1_pdm_to_pcm is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_pdm_to_pcm : entity is "pdm_to_pcm";
-end interconnect_axi_drone_detector_0_1_pdm_to_pcm;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_pdm_to_pcm : entity is "pdm_to_pcm";
+end interconnect_axi_drone_detector_0_2_pdm_to_pcm;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_pdm_to_pcm is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_pdm_to_pcm is
   signal \^cic_ready_flag\ : STD_LOGIC;
   signal cic_signal_out : STD_LOGIC_VECTOR ( 23 downto 0 );
 begin
   cic_ready_flag <= \^cic_ready_flag\;
-u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator_13
+u_cic_decimator: entity work.interconnect_axi_drone_detector_0_2_cic_decimator_13
      port map (
       E(0) => \^cic_ready_flag\,
       Q(23 downto 0) => cic_signal_out(23 downto 0),
@@ -90021,7 +90021,7 @@ u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator_1
       pdm_data_in(0) => pdm_data_in(0),
       w_pdm_read_flag => w_pdm_read_flag
     );
-u_dc_removal: entity work.interconnect_axi_drone_detector_0_1_dc_removal_14
+u_dc_removal: entity work.interconnect_axi_drone_detector_0_2_dc_removal_14
      port map (
       D(23 downto 0) => cic_signal_out(23 downto 0),
       E(0) => \^cic_ready_flag\,
@@ -90061,7 +90061,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_pdm_to_pcm_0 is
+entity interconnect_axi_drone_detector_0_2_pdm_to_pcm_0 is
   port (
     E : out STD_LOGIC_VECTOR ( 0 to 0 );
     pcm_ready_flag : out STD_LOGIC;
@@ -90073,14 +90073,14 @@ entity interconnect_axi_drone_detector_0_1_pdm_to_pcm_0 is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_pdm_to_pcm_0 : entity is "pdm_to_pcm";
-end interconnect_axi_drone_detector_0_1_pdm_to_pcm_0;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_pdm_to_pcm_0 : entity is "pdm_to_pcm";
+end interconnect_axi_drone_detector_0_2_pdm_to_pcm_0;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_pdm_to_pcm_0 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_pdm_to_pcm_0 is
   signal cic_ready_flag : STD_LOGIC;
   signal cic_signal_out : STD_LOGIC_VECTOR ( 23 downto 0 );
 begin
-u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator_11
+u_cic_decimator: entity work.interconnect_axi_drone_detector_0_2_cic_decimator_11
      port map (
       Q(23 downto 0) => cic_signal_out(23 downto 0),
       S_AXI_ACLK => S_AXI_ACLK,
@@ -90089,7 +90089,7 @@ u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator_1
       pdm_data_in(0) => pdm_data_in(0),
       w_pdm_read_flag => w_pdm_read_flag
     );
-u_dc_removal: entity work.interconnect_axi_drone_detector_0_1_dc_removal_12
+u_dc_removal: entity work.interconnect_axi_drone_detector_0_2_dc_removal_12
      port map (
       D(23 downto 0) => cic_signal_out(23 downto 0),
       E(0) => E(0),
@@ -90120,7 +90120,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_pdm_to_pcm_1 is
+entity interconnect_axi_drone_detector_0_2_pdm_to_pcm_1 is
   port (
     E : out STD_LOGIC_VECTOR ( 0 to 0 );
     pcm_ready_flag : out STD_LOGIC;
@@ -90132,14 +90132,14 @@ entity interconnect_axi_drone_detector_0_1_pdm_to_pcm_1 is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_pdm_to_pcm_1 : entity is "pdm_to_pcm";
-end interconnect_axi_drone_detector_0_1_pdm_to_pcm_1;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_pdm_to_pcm_1 : entity is "pdm_to_pcm";
+end interconnect_axi_drone_detector_0_2_pdm_to_pcm_1;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_pdm_to_pcm_1 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_pdm_to_pcm_1 is
   signal cic_ready_flag : STD_LOGIC;
   signal cic_signal_out : STD_LOGIC_VECTOR ( 23 downto 0 );
 begin
-u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator_9
+u_cic_decimator: entity work.interconnect_axi_drone_detector_0_2_cic_decimator_9
      port map (
       Q(23 downto 0) => cic_signal_out(23 downto 0),
       S_AXI_ACLK => S_AXI_ACLK,
@@ -90148,7 +90148,7 @@ u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator_9
       pdm_data_in(0) => pdm_data_in(0),
       w_pdm_read_flag => w_pdm_read_flag
     );
-u_dc_removal: entity work.interconnect_axi_drone_detector_0_1_dc_removal_10
+u_dc_removal: entity work.interconnect_axi_drone_detector_0_2_dc_removal_10
      port map (
       D(23 downto 0) => cic_signal_out(23 downto 0),
       E(0) => E(0),
@@ -90179,7 +90179,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_pdm_to_pcm_2 is
+entity interconnect_axi_drone_detector_0_2_pdm_to_pcm_2 is
   port (
     E : out STD_LOGIC_VECTOR ( 0 to 0 );
     pcm_ready_flag : out STD_LOGIC;
@@ -90191,14 +90191,14 @@ entity interconnect_axi_drone_detector_0_1_pdm_to_pcm_2 is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_pdm_to_pcm_2 : entity is "pdm_to_pcm";
-end interconnect_axi_drone_detector_0_1_pdm_to_pcm_2;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_pdm_to_pcm_2 : entity is "pdm_to_pcm";
+end interconnect_axi_drone_detector_0_2_pdm_to_pcm_2;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_pdm_to_pcm_2 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_pdm_to_pcm_2 is
   signal cic_ready_flag : STD_LOGIC;
   signal cic_signal_out : STD_LOGIC_VECTOR ( 23 downto 0 );
 begin
-u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator_7
+u_cic_decimator: entity work.interconnect_axi_drone_detector_0_2_cic_decimator_7
      port map (
       Q(23 downto 0) => cic_signal_out(23 downto 0),
       S_AXI_ACLK => S_AXI_ACLK,
@@ -90207,7 +90207,7 @@ u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator_7
       pdm_data_in(0) => pdm_data_in(0),
       w_pdm_read_flag => w_pdm_read_flag
     );
-u_dc_removal: entity work.interconnect_axi_drone_detector_0_1_dc_removal_8
+u_dc_removal: entity work.interconnect_axi_drone_detector_0_2_dc_removal_8
      port map (
       D(23 downto 0) => cic_signal_out(23 downto 0),
       E(0) => E(0),
@@ -90238,7 +90238,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_pdm_to_pcm_3 is
+entity interconnect_axi_drone_detector_0_2_pdm_to_pcm_3 is
   port (
     E : out STD_LOGIC_VECTOR ( 0 to 0 );
     pcm_ready_flag : out STD_LOGIC;
@@ -90250,14 +90250,14 @@ entity interconnect_axi_drone_detector_0_1_pdm_to_pcm_3 is
     w_pdm_read_flag : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_pdm_to_pcm_3 : entity is "pdm_to_pcm";
-end interconnect_axi_drone_detector_0_1_pdm_to_pcm_3;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_pdm_to_pcm_3 : entity is "pdm_to_pcm";
+end interconnect_axi_drone_detector_0_2_pdm_to_pcm_3;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_pdm_to_pcm_3 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_pdm_to_pcm_3 is
   signal cic_ready_flag : STD_LOGIC;
   signal cic_signal_out : STD_LOGIC_VECTOR ( 23 downto 0 );
 begin
-u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator
+u_cic_decimator: entity work.interconnect_axi_drone_detector_0_2_cic_decimator
      port map (
       Q(23 downto 0) => cic_signal_out(23 downto 0),
       S_AXI_ACLK => S_AXI_ACLK,
@@ -90266,7 +90266,7 @@ u_cic_decimator: entity work.interconnect_axi_drone_detector_0_1_cic_decimator
       pdm_data_in(0) => pdm_data_in(0),
       w_pdm_read_flag => w_pdm_read_flag
     );
-u_dc_removal: entity work.interconnect_axi_drone_detector_0_1_dc_removal
+u_dc_removal: entity work.interconnect_axi_drone_detector_0_2_dc_removal
      port map (
       D(23 downto 0) => cic_signal_out(23 downto 0),
       E(0) => E(0),
@@ -90297,7 +90297,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_PL_Connector is
+entity interconnect_axi_drone_detector_0_2_PL_Connector is
   port (
     w_drone_detected_flag : out STD_LOGIC;
     S_AXI_ARESETN_0 : out STD_LOGIC;
@@ -90309,16 +90309,16 @@ entity interconnect_axi_drone_detector_0_1_PL_Connector is
     w_best_id_flag3 : out STD_LOGIC;
     \best_id_reg[3]_1\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     w_best_id_flag4 : out STD_LOGIC;
-    pdm_clock : out STD_LOGIC;
+    pdm_clock : out STD_LOGIC_VECTOR ( 0 to 0 );
     S_AXI_ACLK : in STD_LOGIC;
     S_AXI_ARESETN : in STD_LOGIC;
     pdm_data_in : in STD_LOGIC_VECTOR ( 4 downto 0 )
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_PL_Connector : entity is "PL_Connector";
-end interconnect_axi_drone_detector_0_1_PL_Connector;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_PL_Connector : entity is "PL_Connector";
+end interconnect_axi_drone_detector_0_2_PL_Connector;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_PL_Connector is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_PL_Connector is
   signal \Microphone_module[0].u_pdm_to_pcm_n_0\ : STD_LOGIC;
   signal \Microphone_module[0].u_pdm_to_pcm_n_2\ : STD_LOGIC;
   signal \Microphone_module[0].u_pdm_to_pcm_n_3\ : STD_LOGIC;
@@ -90378,7 +90378,7 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_1_PL_Connector is
 begin
   S_AXI_ARESETN_0 <= \^s_axi_aresetn_0\;
   w_drone_detected_flag <= \^w_drone_detected_flag\;
-\Microphone_module[0].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_1_pdm_to_pcm
+\Microphone_module[0].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_2_pdm_to_pcm
      port map (
       S_AXI_ACLK => S_AXI_ACLK,
       S_AXI_ARESETN => S_AXI_ARESETN,
@@ -90399,7 +90399,7 @@ begin
       pdm_data_in(0) => pdm_data_in(0),
       w_pdm_read_flag => w_pdm_read_flag
     );
-\Microphone_module[1].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_1_pdm_to_pcm_0
+\Microphone_module[1].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_2_pdm_to_pcm_0
      port map (
       E(0) => \Microphone_module[1].u_pdm_to_pcm_n_0\,
       S_AXI_ACLK => S_AXI_ACLK,
@@ -90410,7 +90410,7 @@ begin
       pdm_data_in(0) => pdm_data_in(1),
       w_pdm_read_flag => w_pdm_read_flag
     );
-\Microphone_module[2].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_1_pdm_to_pcm_1
+\Microphone_module[2].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_2_pdm_to_pcm_1
      port map (
       E(0) => \Microphone_module[2].u_pdm_to_pcm_n_0\,
       S_AXI_ACLK => S_AXI_ACLK,
@@ -90421,7 +90421,7 @@ begin
       pdm_data_in(0) => pdm_data_in(2),
       w_pdm_read_flag => w_pdm_read_flag
     );
-\Microphone_module[3].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_1_pdm_to_pcm_2
+\Microphone_module[3].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_2_pdm_to_pcm_2
      port map (
       E(0) => \Microphone_module[3].u_pdm_to_pcm_n_0\,
       S_AXI_ACLK => S_AXI_ACLK,
@@ -90432,7 +90432,7 @@ begin
       pdm_data_in(0) => pdm_data_in(3),
       w_pdm_read_flag => w_pdm_read_flag
     );
-\Microphone_module[4].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_1_pdm_to_pcm_3
+\Microphone_module[4].u_pdm_to_pcm\: entity work.interconnect_axi_drone_detector_0_2_pdm_to_pcm_3
      port map (
       E(0) => \Microphone_module[4].u_pdm_to_pcm_n_0\,
       S_AXI_ACLK => S_AXI_ACLK,
@@ -90443,7 +90443,7 @@ begin
       pdm_data_in(0) => pdm_data_in(4),
       w_pdm_read_flag => w_pdm_read_flag
     );
-\tdoa_best[1].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_1_tdoa_correlator
+\tdoa_best[1].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_2_tdoa_correlator
      port map (
       A(15) => u_mic_correlation_n_0,
       A(14) => u_mic_correlation_n_1,
@@ -90478,7 +90478,7 @@ begin
       pcm_signal_out(15 downto 0) => \w_pcm_signal[1]_5\(15 downto 0),
       w_best_id_flag1 => w_best_id_flag1
     );
-\tdoa_best[2].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_1_tdoa_correlator_4
+\tdoa_best[2].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_2_tdoa_correlator_4
      port map (
       A(15) => u_mic_correlation_n_0,
       A(14) => u_mic_correlation_n_1,
@@ -90513,7 +90513,7 @@ begin
       pcm_signal_out(15 downto 0) => \w_pcm_signal[2]_7\(15 downto 0),
       w_best_id_flag2 => w_best_id_flag2
     );
-\tdoa_best[3].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_1_tdoa_correlator_5
+\tdoa_best[3].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_2_tdoa_correlator_5
      port map (
       A(15) => u_mic_correlation_n_0,
       A(14) => u_mic_correlation_n_1,
@@ -90548,7 +90548,7 @@ begin
       pcm_signal_out(15 downto 0) => \w_pcm_signal[3]_9\(15 downto 0),
       w_best_id_flag3 => w_best_id_flag3
     );
-\tdoa_best[4].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_1_tdoa_correlator_6
+\tdoa_best[4].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_2_tdoa_correlator_6
      port map (
       A(15) => u_mic_correlation_n_0,
       A(14) => u_mic_correlation_n_1,
@@ -90582,14 +90582,14 @@ begin
       pcm_signal_out(15 downto 0) => \w_pcm_signal[4]_11\(15 downto 0),
       w_best_id_flag4 => w_best_id_flag4
     );
-u_clock_divider: entity work.interconnect_axi_drone_detector_0_1_clock_divider
+u_clock_divider: entity work.interconnect_axi_drone_detector_0_2_clock_divider
      port map (
       S_AXI_ACLK => S_AXI_ACLK,
-      pdm_clock => pdm_clock,
+      pdm_clock(0) => pdm_clock(0),
       pdm_read_flag_reg_0 => \^s_axi_aresetn_0\,
       w_pdm_read_flag => w_pdm_read_flag
     );
-u_mic_correlation: entity work.interconnect_axi_drone_detector_0_1_mic_correlation
+u_mic_correlation: entity work.interconnect_axi_drone_detector_0_2_mic_correlation
      port map (
       A(15) => u_mic_correlation_n_0,
       A(14) => u_mic_correlation_n_1,
@@ -90639,9 +90639,9 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1_axi_drone_detector is
+entity interconnect_axi_drone_detector_0_2_axi_drone_detector is
   port (
-    pdm_clock : out STD_LOGIC;
+    pdm_clock : out STD_LOGIC_VECTOR ( 0 to 0 );
     S_AXI_AWREADY : out STD_LOGIC;
     S_AXI_ARREADY : out STD_LOGIC;
     S_AXI_RDATA : out STD_LOGIC_VECTOR ( 21 downto 0 );
@@ -90658,10 +90658,10 @@ entity interconnect_axi_drone_detector_0_1_axi_drone_detector is
     S_AXI_RREADY : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_1_axi_drone_detector : entity is "axi_drone_detector";
-end interconnect_axi_drone_detector_0_1_axi_drone_detector;
+  attribute ORIG_REF_NAME of interconnect_axi_drone_detector_0_2_axi_drone_detector : entity is "axi_drone_detector";
+end interconnect_axi_drone_detector_0_2_axi_drone_detector;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1_axi_drone_detector is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2_axi_drone_detector is
   signal \^s_axi_arready\ : STD_LOGIC;
   signal \^s_axi_awready\ : STD_LOGIC;
   signal \^s_axi_bvalid\ : STD_LOGIC;
@@ -91194,7 +91194,7 @@ axi_rvalid_reg: unisim.vcomponents.FDRE
       Q => \^s_axi_rvalid\,
       R => u_PL_Connector_n_1
     );
-u_PL_Connector: entity work.interconnect_axi_drone_detector_0_1_PL_Connector
+u_PL_Connector: entity work.interconnect_axi_drone_detector_0_2_PL_Connector
      port map (
       Q(3 downto 0) => w_best_id1(3 downto 0),
       S_AXI_ACLK => S_AXI_ACLK,
@@ -91203,7 +91203,7 @@ u_PL_Connector: entity work.interconnect_axi_drone_detector_0_1_PL_Connector
       \best_id_reg[3]\(3 downto 0) => w_best_id2(3 downto 0),
       \best_id_reg[3]_0\(3 downto 0) => w_best_id3(3 downto 0),
       \best_id_reg[3]_1\(3 downto 0) => w_best_id4(3 downto 0),
-      pdm_clock => pdm_clock,
+      pdm_clock(0) => pdm_clock(0),
       pdm_data_in(4 downto 0) => pdm_data_in(4 downto 0),
       w_best_id_flag1 => w_best_id_flag1,
       w_best_id_flag2 => w_best_id_flag2,
@@ -91216,10 +91216,10 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity interconnect_axi_drone_detector_0_1 is
+entity interconnect_axi_drone_detector_0_2 is
   port (
     pdm_data_in : in STD_LOGIC_VECTOR ( 4 downto 0 );
-    pdm_clock : out STD_LOGIC;
+    pdm_clock : out STD_LOGIC_VECTOR ( 4 downto 0 );
     S_AXI_ACLK : in STD_LOGIC;
     S_AXI_ARESETN : in STD_LOGIC;
     S_AXI_AWADDR : in STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -91241,21 +91241,22 @@ entity interconnect_axi_drone_detector_0_1 is
     S_AXI_RREADY : in STD_LOGIC
   );
   attribute NotValidForBitStream : boolean;
-  attribute NotValidForBitStream of interconnect_axi_drone_detector_0_1 : entity is true;
+  attribute NotValidForBitStream of interconnect_axi_drone_detector_0_2 : entity is true;
   attribute CHECK_LICENSE_TYPE : string;
-  attribute CHECK_LICENSE_TYPE of interconnect_axi_drone_detector_0_1 : entity is "interconnect_axi_drone_detector_0_1,axi_drone_detector,{}";
+  attribute CHECK_LICENSE_TYPE of interconnect_axi_drone_detector_0_2 : entity is "interconnect_axi_drone_detector_0_2,axi_drone_detector,{}";
   attribute DowngradeIPIdentifiedWarnings : string;
-  attribute DowngradeIPIdentifiedWarnings of interconnect_axi_drone_detector_0_1 : entity is "yes";
+  attribute DowngradeIPIdentifiedWarnings of interconnect_axi_drone_detector_0_2 : entity is "yes";
   attribute IP_DEFINITION_SOURCE : string;
-  attribute IP_DEFINITION_SOURCE of interconnect_axi_drone_detector_0_1 : entity is "module_ref";
+  attribute IP_DEFINITION_SOURCE of interconnect_axi_drone_detector_0_2 : entity is "module_ref";
   attribute X_CORE_INFO : string;
-  attribute X_CORE_INFO of interconnect_axi_drone_detector_0_1 : entity is "axi_drone_detector,Vivado 2026.1";
-end interconnect_axi_drone_detector_0_1;
+  attribute X_CORE_INFO of interconnect_axi_drone_detector_0_2 : entity is "axi_drone_detector,Vivado 2026.1";
+end interconnect_axi_drone_detector_0_2;
 
-architecture STRUCTURE of interconnect_axi_drone_detector_0_1 is
+architecture STRUCTURE of interconnect_axi_drone_detector_0_2 is
   signal \<const0>\ : STD_LOGIC;
   signal \^s_axi_awready\ : STD_LOGIC;
   signal \^s_axi_rdata\ : STD_LOGIC_VECTOR ( 25 downto 0 );
+  signal \^pdm_clock\ : STD_LOGIC_VECTOR ( 4 to 4 );
   attribute X_INTERFACE_INFO : string;
   attribute X_INTERFACE_INFO of S_AXI_ACLK : signal is "xilinx.com:signal:clock:1.0 S_AXI_ACLK CLK";
   attribute X_INTERFACE_MODE : string;
@@ -91303,11 +91304,16 @@ begin
   S_AXI_RRESP(1) <= \<const0>\;
   S_AXI_RRESP(0) <= \<const0>\;
   S_AXI_WREADY <= \^s_axi_awready\;
+  pdm_clock(4) <= \^pdm_clock\(4);
+  pdm_clock(3) <= \^pdm_clock\(4);
+  pdm_clock(2) <= \^pdm_clock\(4);
+  pdm_clock(1) <= \^pdm_clock\(4);
+  pdm_clock(0) <= \^pdm_clock\(4);
 GND: unisim.vcomponents.GND
      port map (
       G => \<const0>\
     );
-inst: entity work.interconnect_axi_drone_detector_0_1_axi_drone_detector
+inst: entity work.interconnect_axi_drone_detector_0_2_axi_drone_detector
      port map (
       S_AXI_ACLK => S_AXI_ACLK,
       S_AXI_ARADDR(1 downto 0) => S_AXI_ARADDR(3 downto 2),
@@ -91323,7 +91329,7 @@ inst: entity work.interconnect_axi_drone_detector_0_1_axi_drone_detector
       S_AXI_RREADY => S_AXI_RREADY,
       S_AXI_RVALID => S_AXI_RVALID,
       S_AXI_WVALID => S_AXI_WVALID,
-      pdm_clock => pdm_clock,
+      pdm_clock(0) => \^pdm_clock\(4),
       pdm_data_in(4 downto 0) => pdm_data_in(4 downto 0)
     );
 end STRUCTURE;

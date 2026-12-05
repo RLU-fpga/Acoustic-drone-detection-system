@@ -1,6 +1,10 @@
-set_property -dict { PACKAGE_PIN Y18 IOSTANDARD LVCMOS33 } [get_ports { pdm_clock_0 }];
-set_property -dict { PACKAGE_PIN Y19 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[0] }];
-set_property -dict { PACKAGE_PIN Y16 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[1] }];
-set_property -dict { PACKAGE_PIN Y17 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[2] }];
-set_property -dict { PACKAGE_PIN U18 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[3] }];
-set_property -dict { PACKAGE_PIN U19 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[4] }];
+set_property -dict { PACKAGE_PIN U5 IOSTANDARD LVCMOS33 } [get_ports { pdm_clock_0[0] }];
+set_property -dict { PACKAGE_PIN V5 IOSTANDARD LVCMOS33 } [get_ports { pdm_clock_0[1] }];
+set_property -dict { PACKAGE_PIN V6 IOSTANDARD LVCMOS33 } [get_ports { pdm_clock_0[2] }];
+set_property -dict { PACKAGE_PIN U7 IOSTANDARD LVCMOS33 } [get_ports { pdm_clock_0[3] }];
+set_property -dict { PACKAGE_PIN V7 IOSTANDARD LVCMOS33 } [get_ports { pdm_clock_0[4] }];
+set_property -dict { PACKAGE_PIN T14 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[0] }];
+set_property -dict { PACKAGE_PIN U12 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[1] }];
+set_property -dict { PACKAGE_PIN U13 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[2] }];
+set_property -dict { PACKAGE_PIN V13 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[3] }];
+set_property -dict { PACKAGE_PIN V15 IOSTANDARD LVCMOS33 } [get_ports { pdm_data_in_0[4] }];
