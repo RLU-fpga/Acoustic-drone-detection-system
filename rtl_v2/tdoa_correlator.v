@@ -36,6 +36,9 @@ module tdoa_correlator(
     
     
     
+    
+    
+    
     reg signed [15:0] memory [0:8];
     reg signed [39:0] accumulator [0:8];
     
@@ -76,7 +79,7 @@ module tdoa_correlator(
         
             if (comparing) begin // Compares accumulator values, and finds Best_ID
             
-                comporator_id <= comporator_id + 8'd1;
+                comporator_id <= comporator_id + 4'd1;
                 
                 accumulator[comporator_id] <= 40'sd0;
                 
@@ -97,19 +100,7 @@ module tdoa_correlator(
                                     
                 end
             
-            end
-            
-            if (pcm_ready_flag && (drone_detected_flag == 1'b0)) begin 
-                
-                    for (z = 0; z <= 8; z = z + 1) begin // Drones not detected accumulator and counter 0
-                        
-                        accumulator[z] <= 40'sd0;
-                        
-                        counter <= 8'd0;
-                        
-                    end
-                
-                end
+            end         
         
             if (pcm_ready_flag) begin
             
@@ -121,7 +112,7 @@ module tdoa_correlator(
                 
                 end
                 
-                if (drone_detected_flag) begin // When drone detected then calculations happen
+                if (drone_detected_flag && !comparing) begin // When drone detected and its not comparing than calculations begin.
                 
                     counter <= counter + 8'd1;
                     
@@ -134,7 +125,7 @@ module tdoa_correlator(
                     if (counter == 255) begin // Once counter reaches maximum value it gives flag for comporator
                 
                         comparing <= 1'b1;
-                        comporator_id <= 8'd1;
+                        comporator_id <= 4'd1;
                     
                     
                         best_value <= accumulator[0];
@@ -144,6 +135,18 @@ module tdoa_correlator(
                     
                     end
                     
+                end
+                
+                if (!drone_detected_flag) begin // Update! If drone is undetected than accumulators are resetted, for proper values when the drone is detected.
+                
+                    best_id_flag <= 1'b0;
+                
+                    for (i = 0; i <= 8; i = i + 1) begin
+                    
+                        accumulator[i] <= 40'sd0;
+                    
+                    end    
+                
                 end
             
             
