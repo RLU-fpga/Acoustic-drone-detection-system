@@ -112,7 +112,7 @@ module tdoa_correlator(
                 
                 end
                 
-                if (drone_detected_flag && !comparing) begin // When drone detected and its not comparing than calculations begin.
+                if (drone_detected_flag) begin // When drone detected and its not comparing than calculations begin.
                 
                     counter <= counter + 8'd1;
                     
@@ -125,13 +125,12 @@ module tdoa_correlator(
                     if (counter == 255) begin // Once counter reaches maximum value it gives flag for comporator
                 
                         comparing <= 1'b1;
-                        comporator_id <= 4'd1;
+                        comporator_id <= 4'd0;
                     
-                    
-                        best_value <= accumulator[0];
-                        best_id <= 8'd0;
-                        accumulator[0] <= 40'sd0;
+                   
+                        best_id <= 4'd0;
                         best_id_flag <= 1'b0;
+                        best_value <= 40'd0;
                     
                     end
                     
@@ -140,6 +139,7 @@ module tdoa_correlator(
                 if (!drone_detected_flag) begin // Update! If drone is undetected than accumulators are resetted, for proper values when the drone is detected.
                 
                     best_id_flag <= 1'b0;
+                    counter <= 8'd0;
                 
                     for (i = 0; i <= 8; i = i + 1) begin
                     
