@@ -129,7 +129,7 @@ module PL_Connector(
             .drone_detected_flag (w_drone_detected_flag),
             .best_id (w_best_id[z]),
             .best_id_flag (w_best_id_flag[z]),
-            .frame_counter (frame_counter[z])
+            .frame_counter (w_frame_counter[z])
     
         );
         end

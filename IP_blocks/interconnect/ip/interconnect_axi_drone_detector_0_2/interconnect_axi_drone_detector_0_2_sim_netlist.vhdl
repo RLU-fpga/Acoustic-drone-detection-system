@@ -2,7 +2,7 @@
 -- Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
--- Date        : Sun Dec  6 16:50:10 2026
+-- Date        : Sun Dec  6 18:27:42 2026
 -- Host        : FPGA-MONSTER running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim
 --               /home/rytis/Documents/GitHub/Acoustic-drone-detection-system/IP_blocks/interconnect/ip/interconnect_axi_drone_detector_0_2/interconnect_axi_drone_detector_0_2_sim_netlist.vhdl
@@ -37963,8 +37963,8 @@ use UNISIM.VCOMPONENTS.ALL;
 entity interconnect_axi_drone_detector_0_2_tdoa_correlator is
   port (
     w_best_id_flag1 : out STD_LOGIC;
-    w_frame_counter : out STD_LOGIC_VECTOR ( 0 to 0 );
     Q : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    w_frame_counter : out STD_LOGIC_VECTOR ( 1 downto 0 );
     \p_1_out__4_0\ : in STD_LOGIC;
     \p_1_out__0_0\ : in STD_LOGIC;
     E : in STD_LOGIC_VECTOR ( 0 to 0 );
@@ -37974,13 +37974,13 @@ entity interconnect_axi_drone_detector_0_2_tdoa_correlator is
     A : in STD_LOGIC_VECTOR ( 15 downto 0 );
     \p_1_out__7_0\ : in STD_LOGIC;
     \p_1_out__7_1\ : in STD_LOGIC;
-    \frame_counter_reg[0]_0\ : in STD_LOGIC;
     S_AXI_ARESETN : in STD_LOGIC;
     pcm_ready_flag : in STD_LOGIC;
     best_id_flag_reg_0 : in STD_LOGIC;
     \p_1_out__0_1\ : in STD_LOGIC;
     \p_1_out__7_2\ : in STD_LOGIC;
     \p_1_out__6_0\ : in STD_LOGIC;
+    \frame_counter_reg[0]_0\ : in STD_LOGIC;
     \counter_reg[7]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
   attribute ORIG_REF_NAME : string;
@@ -38238,6 +38238,8 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator is
   signal \counter[7]_i_3_n_0\ : STD_LOGIC;
   signal counter_reg : STD_LOGIC_VECTOR ( 7 downto 0 );
   signal \frame_counter[0]_i_1_n_0\ : STD_LOGIC;
+  signal \frame_counter[1]_i_1_n_0\ : STD_LOGIC;
+  signal \frame_counter[1]_i_2_n_0\ : STD_LOGIC;
   signal \memory_reg[0]_14\ : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal \memory_reg[1]_17\ : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal \memory_reg[2]_18\ : STD_LOGIC_VECTOR ( 15 downto 0 );
@@ -38967,7 +38969,7 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator is
   signal p_1_out_n_98 : STD_LOGIC;
   signal p_1_out_n_99 : STD_LOGIC;
   signal \^w_best_id_flag1\ : STD_LOGIC;
-  signal \^w_frame_counter\ : STD_LOGIC_VECTOR ( 0 to 0 );
+  signal \^w_frame_counter\ : STD_LOGIC_VECTOR ( 1 downto 0 );
   signal \NLW_best_value_reg[39]_i_19_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \NLW_best_value_reg[39]_i_28_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \NLW_best_value_reg[39]_i_3_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -39077,7 +39079,6 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator is
   attribute COMPARATOR_THRESHOLD of \best_value_reg[39]_i_37\ : label is 11;
   attribute COMPARATOR_THRESHOLD of \best_value_reg[39]_i_8\ : label is 11;
   attribute SOFT_HLUTNM of comparing_i_3 : label is "soft_lutpair75";
-  attribute SOFT_HLUTNM of \comporator_id[0]_i_1\ : label is "soft_lutpair80";
   attribute SOFT_HLUTNM of \comporator_id[1]_i_1\ : label is "soft_lutpair80";
   attribute SOFT_HLUTNM of \comporator_id[2]_i_1\ : label is "soft_lutpair77";
   attribute SOFT_HLUTNM of \comporator_id[3]_i_1\ : label is "soft_lutpair77";
@@ -39087,6 +39088,7 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator is
   attribute SOFT_HLUTNM of \counter[4]_i_1__4\ : label is "soft_lutpair75";
   attribute SOFT_HLUTNM of \counter[6]_i_1__4\ : label is "soft_lutpair78";
   attribute SOFT_HLUTNM of \counter[7]_i_2\ : label is "soft_lutpair78";
+  attribute SOFT_HLUTNM of \frame_counter[1]_i_2\ : label is "soft_lutpair80";
   attribute METHODOLOGY_DRC_VIOS : string;
   attribute METHODOLOGY_DRC_VIOS of p_1_out : label is "{SYNTH-11 {cell *THIS*}}";
   attribute METHODOLOGY_DRC_VIOS of \p_1_out__0\ : label is "{SYNTH-11 {cell *THIS*}}";
@@ -39099,7 +39101,7 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_2_tdoa_correlator is
   attribute METHODOLOGY_DRC_VIOS of \p_1_out__7\ : label is "{SYNTH-11 {cell *THIS*}}";
 begin
   w_best_id_flag1 <= \^w_best_id_flag1\;
-  w_frame_counter(0) <= \^w_frame_counter\(0);
+  w_frame_counter(1 downto 0) <= \^w_frame_counter\(1 downto 0);
 \accumulator_reg[0][0]\: unisim.vcomponents.FDRE
      port map (
       C => S_AXI_ACLK,
@@ -45301,12 +45303,42 @@ comparing_reg: unisim.vcomponents.FDRE
       I5 => \^w_frame_counter\(0),
       O => \frame_counter[0]_i_1_n_0\
     );
+\frame_counter[1]_i_1\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"DFFFFFFF20000000"
+    )
+        port map (
+      I0 => \^w_frame_counter\(0),
+      I1 => comporator_id_reg(2),
+      I2 => comporator_id_reg(3),
+      I3 => comparing,
+      I4 => \frame_counter[1]_i_2_n_0\,
+      I5 => \^w_frame_counter\(1),
+      O => \frame_counter[1]_i_1_n_0\
+    );
+\frame_counter[1]_i_2\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => comporator_id_reg(1),
+      I1 => comporator_id_reg(0),
+      O => \frame_counter[1]_i_2_n_0\
+    );
 \frame_counter_reg[0]\: unisim.vcomponents.FDRE
      port map (
       C => S_AXI_ACLK,
       CE => '1',
       D => \frame_counter[0]_i_1_n_0\,
       Q => \^w_frame_counter\(0),
+      R => \frame_counter_reg[0]_0\
+    );
+\frame_counter_reg[1]\: unisim.vcomponents.FDRE
+     port map (
+      C => S_AXI_ACLK,
+      CE => '1',
+      D => \frame_counter[1]_i_1_n_0\,
+      Q => \^w_frame_counter\(1),
       R => \frame_counter_reg[0]_0\
     );
 \memory_reg[0][0]\: unisim.vcomponents.FDRE
@@ -90395,8 +90427,8 @@ entity interconnect_axi_drone_detector_0_2_PL_Connector is
     w_drone_detected_flag : out STD_LOGIC;
     S_AXI_ARESETN_0 : out STD_LOGIC;
     Q : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    w_frame_counter : out STD_LOGIC_VECTOR ( 1 downto 0 );
     w_best_id_flag1 : out STD_LOGIC;
-    w_frame_counter : out STD_LOGIC_VECTOR ( 0 to 0 );
     \best_id_reg[3]\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     w_best_id_flag2 : out STD_LOGIC;
     \best_id_reg[3]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -90597,7 +90629,7 @@ begin
       pcm_ready_flag => \w_pcm_ready_flag[1]_4\,
       pcm_signal_out(15 downto 0) => \w_pcm_signal[1]_5\(15 downto 0),
       w_best_id_flag1 => w_best_id_flag1,
-      w_frame_counter(0) => w_frame_counter(0)
+      w_frame_counter(1 downto 0) => w_frame_counter(1 downto 0)
     );
 \tdoa_best[2].u_tdoa_correlator\: entity work.interconnect_axi_drone_detector_0_2_tdoa_correlator_4
      port map (
@@ -90767,7 +90799,7 @@ entity interconnect_axi_drone_detector_0_2_axi_drone_detector is
     pdm_clock : out STD_LOGIC_VECTOR ( 0 to 0 );
     S_AXI_AWREADY : out STD_LOGIC;
     S_AXI_ARREADY : out STD_LOGIC;
-    S_AXI_RDATA : out STD_LOGIC_VECTOR ( 22 downto 0 );
+    S_AXI_RDATA : out STD_LOGIC_VECTOR ( 23 downto 0 );
     S_AXI_BVALID : out STD_LOGIC;
     S_AXI_RVALID : out STD_LOGIC;
     S_AXI_ACLK : in STD_LOGIC;
@@ -90805,7 +90837,7 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_2_axi_drone_detector
   signal w_best_id_flag3 : STD_LOGIC;
   signal w_best_id_flag4 : STD_LOGIC;
   signal w_drone_detected_flag : STD_LOGIC;
-  signal w_frame_counter : STD_LOGIC_VECTOR ( 1 to 1 );
+  signal w_frame_counter : STD_LOGIC_VECTOR ( 1 downto 0 );
   attribute SOFT_HLUTNM : string;
   attribute SOFT_HLUTNM of axi_arready0 : label is "soft_lutpair107";
   attribute SOFT_HLUTNM of axi_awready0 : label is "soft_lutpair106";
@@ -90813,21 +90845,23 @@ architecture STRUCTURE of interconnect_axi_drone_detector_0_2_axi_drone_detector
   attribute SOFT_HLUTNM of \axi_rdata[0]_i_1\ : label is "soft_lutpair108";
   attribute SOFT_HLUTNM of \axi_rdata[10]_i_1\ : label is "soft_lutpair117";
   attribute SOFT_HLUTNM of \axi_rdata[11]_i_1\ : label is "soft_lutpair111";
-  attribute SOFT_HLUTNM of \axi_rdata[12]_i_1\ : label is "soft_lutpair116";
+  attribute SOFT_HLUTNM of \axi_rdata[12]_i_1\ : label is "soft_lutpair117";
   attribute SOFT_HLUTNM of \axi_rdata[13]_i_1\ : label is "soft_lutpair112";
   attribute SOFT_HLUTNM of \axi_rdata[14]_i_1\ : label is "soft_lutpair116";
   attribute SOFT_HLUTNM of \axi_rdata[15]_i_1\ : label is "soft_lutpair112";
-  attribute SOFT_HLUTNM of \axi_rdata[16]_i_1\ : label is "soft_lutpair115";
+  attribute SOFT_HLUTNM of \axi_rdata[16]_i_1\ : label is "soft_lutpair116";
   attribute SOFT_HLUTNM of \axi_rdata[17]_i_1\ : label is "soft_lutpair115";
   attribute SOFT_HLUTNM of \axi_rdata[18]_i_1\ : label is "soft_lutpair113";
-  attribute SOFT_HLUTNM of \axi_rdata[19]_i_1\ : label is "soft_lutpair114";
-  attribute SOFT_HLUTNM of \axi_rdata[1]_i_1\ : label is "soft_lutpair118";
+  attribute SOFT_HLUTNM of \axi_rdata[19]_i_1\ : label is "soft_lutpair115";
+  attribute SOFT_HLUTNM of \axi_rdata[1]_i_1\ : label is "soft_lutpair119";
   attribute SOFT_HLUTNM of \axi_rdata[20]_i_1\ : label is "soft_lutpair113";
+  attribute SOFT_HLUTNM of \axi_rdata[21]_i_1\ : label is "soft_lutpair114";
   attribute SOFT_HLUTNM of \axi_rdata[22]_i_1\ : label is "soft_lutpair114";
+  attribute SOFT_HLUTNM of \axi_rdata[28]_i_2\ : label is "soft_lutpair119";
   attribute SOFT_HLUTNM of \axi_rdata[2]_i_1\ : label is "soft_lutpair108";
   attribute SOFT_HLUTNM of \axi_rdata[3]_i_1\ : label is "soft_lutpair109";
   attribute SOFT_HLUTNM of \axi_rdata[4]_i_1\ : label is "soft_lutpair118";
-  attribute SOFT_HLUTNM of \axi_rdata[5]_i_1\ : label is "soft_lutpair117";
+  attribute SOFT_HLUTNM of \axi_rdata[5]_i_1\ : label is "soft_lutpair118";
   attribute SOFT_HLUTNM of \axi_rdata[6]_i_1\ : label is "soft_lutpair109";
   attribute SOFT_HLUTNM of \axi_rdata[7]_i_1\ : label is "soft_lutpair110";
   attribute SOFT_HLUTNM of \axi_rdata[8]_i_1\ : label is "soft_lutpair110";
@@ -91024,6 +91058,16 @@ axi_bvalid_reg: unisim.vcomponents.FDRE
       I1 => S_AXI_ARADDR(0),
       I2 => S_AXI_ARADDR(1),
       O => p_2_out(20)
+    );
+\axi_rdata[21]_i_1\: unisim.vcomponents.LUT3
+    generic map(
+      INIT => X"0E"
+    )
+        port map (
+      I0 => w_frame_counter(0),
+      I1 => S_AXI_ARADDR(0),
+      I2 => S_AXI_ARADDR(1),
+      O => p_2_out(21)
     );
 \axi_rdata[22]_i_1\: unisim.vcomponents.LUT3
     generic map(
@@ -91237,12 +91281,20 @@ axi_bvalid_reg: unisim.vcomponents.FDRE
       Q => S_AXI_RDATA(20),
       R => u_PL_Connector_n_1
     );
+\axi_rdata_reg[21]\: unisim.vcomponents.FDRE
+     port map (
+      C => S_AXI_ACLK,
+      CE => axi_rvalid01_out,
+      D => p_2_out(21),
+      Q => S_AXI_RDATA(21),
+      R => u_PL_Connector_n_1
+    );
 \axi_rdata_reg[22]\: unisim.vcomponents.FDRE
      port map (
       C => S_AXI_ACLK,
       CE => axi_rvalid01_out,
       D => p_2_out(22),
-      Q => S_AXI_RDATA(21),
+      Q => S_AXI_RDATA(22),
       R => u_PL_Connector_n_1
     );
 \axi_rdata_reg[28]\: unisim.vcomponents.FDRE
@@ -91250,7 +91302,7 @@ axi_bvalid_reg: unisim.vcomponents.FDRE
       C => S_AXI_ACLK,
       CE => axi_rvalid01_out,
       D => p_2_out(28),
-      Q => S_AXI_RDATA(22),
+      Q => S_AXI_RDATA(23),
       R => u_PL_Connector_n_1
     );
 \axi_rdata_reg[2]\: unisim.vcomponents.FDRE
@@ -91352,7 +91404,7 @@ u_PL_Connector: entity work.interconnect_axi_drone_detector_0_2_PL_Connector
       w_best_id_flag3 => w_best_id_flag3,
       w_best_id_flag4 => w_best_id_flag4,
       w_drone_detected_flag => w_drone_detected_flag,
-      w_frame_counter(0) => w_frame_counter(1)
+      w_frame_counter(1 downto 0) => w_frame_counter(1 downto 0)
     );
 end STRUCTURE;
 library IEEE;
@@ -91441,9 +91493,7 @@ begin
   S_AXI_RDATA(25) <= \^s_axi_rdata\(25);
   S_AXI_RDATA(24) <= \<const0>\;
   S_AXI_RDATA(23) <= \<const0>\;
-  S_AXI_RDATA(22) <= \^s_axi_rdata\(22);
-  S_AXI_RDATA(21) <= \^s_axi_rdata\(25);
-  S_AXI_RDATA(20 downto 0) <= \^s_axi_rdata\(20 downto 0);
+  S_AXI_RDATA(22 downto 0) <= \^s_axi_rdata\(22 downto 0);
   S_AXI_RRESP(1) <= \<const0>\;
   S_AXI_RRESP(0) <= \<const0>\;
   S_AXI_WREADY <= \^s_axi_awready\;
@@ -91467,9 +91517,8 @@ inst: entity work.interconnect_axi_drone_detector_0_2_axi_drone_detector
       S_AXI_AWVALID => S_AXI_AWVALID,
       S_AXI_BREADY => S_AXI_BREADY,
       S_AXI_BVALID => S_AXI_BVALID,
-      S_AXI_RDATA(22) => \^s_axi_rdata\(25),
-      S_AXI_RDATA(21) => \^s_axi_rdata\(22),
-      S_AXI_RDATA(20 downto 0) => \^s_axi_rdata\(20 downto 0),
+      S_AXI_RDATA(23) => \^s_axi_rdata\(25),
+      S_AXI_RDATA(22 downto 0) => \^s_axi_rdata\(22 downto 0),
       S_AXI_RREADY => S_AXI_RREADY,
       S_AXI_RVALID => S_AXI_RVALID,
       S_AXI_WVALID => S_AXI_WVALID,

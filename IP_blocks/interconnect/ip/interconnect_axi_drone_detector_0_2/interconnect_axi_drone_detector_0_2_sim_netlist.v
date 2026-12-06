@@ -2,7 +2,7 @@
 // Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
-// Date        : Sun Dec  6 16:50:10 2026
+// Date        : Sun Dec  6 18:27:42 2026
 // Host        : FPGA-MONSTER running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim
 //               /home/rytis/Documents/GitHub/Acoustic-drone-detection-system/IP_blocks/interconnect/ip/interconnect_axi_drone_detector_0_2/interconnect_axi_drone_detector_0_2_sim_netlist.v
@@ -88,9 +88,7 @@ module interconnect_axi_drone_detector_0_2
   assign S_AXI_RDATA[25] = \^S_AXI_RDATA [25];
   assign S_AXI_RDATA[24] = \<const0> ;
   assign S_AXI_RDATA[23] = \<const0> ;
-  assign S_AXI_RDATA[22] = \^S_AXI_RDATA [22];
-  assign S_AXI_RDATA[21] = \^S_AXI_RDATA [25];
-  assign S_AXI_RDATA[20:0] = \^S_AXI_RDATA [20:0];
+  assign S_AXI_RDATA[22:0] = \^S_AXI_RDATA [22:0];
   assign S_AXI_RRESP[1] = \<const0> ;
   assign S_AXI_RRESP[0] = \<const0> ;
   assign S_AXI_WREADY = S_AXI_AWREADY;
@@ -111,7 +109,7 @@ module interconnect_axi_drone_detector_0_2
         .S_AXI_AWVALID(S_AXI_AWVALID),
         .S_AXI_BREADY(S_AXI_BREADY),
         .S_AXI_BVALID(S_AXI_BVALID),
-        .S_AXI_RDATA({\^S_AXI_RDATA [25],\^S_AXI_RDATA [22],\^S_AXI_RDATA [20:0]}),
+        .S_AXI_RDATA({\^S_AXI_RDATA [25],\^S_AXI_RDATA [22:0]}),
         .S_AXI_RREADY(S_AXI_RREADY),
         .S_AXI_RVALID(S_AXI_RVALID),
         .S_AXI_WVALID(S_AXI_WVALID),
@@ -124,8 +122,8 @@ module interconnect_axi_drone_detector_0_2_PL_Connector
    (w_drone_detected_flag,
     S_AXI_ARESETN_0,
     Q,
-    w_best_id_flag1,
     w_frame_counter,
+    w_best_id_flag1,
     \best_id_reg[3] ,
     w_best_id_flag2,
     \best_id_reg[3]_0 ,
@@ -139,8 +137,8 @@ module interconnect_axi_drone_detector_0_2_PL_Connector
   output w_drone_detected_flag;
   output S_AXI_ARESETN_0;
   output [3:0]Q;
+  output [1:0]w_frame_counter;
   output w_best_id_flag1;
-  output [0:0]w_frame_counter;
   output [3:0]\best_id_reg[3] ;
   output w_best_id_flag2;
   output [3:0]\best_id_reg[3]_0 ;
@@ -217,7 +215,7 @@ module interconnect_axi_drone_detector_0_2_PL_Connector
   wire w_best_id_flag3;
   wire w_best_id_flag4;
   wire w_drone_detected_flag;
-  wire [0:0]w_frame_counter;
+  wire [1:0]w_frame_counter;
   wire \w_pcm_ready_flag[0]_2 ;
   wire \w_pcm_ready_flag[1]_4 ;
   wire \w_pcm_ready_flag[2]_6 ;
@@ -432,7 +430,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
   output [0:0]pdm_clock;
   output S_AXI_AWREADY;
   output S_AXI_ARREADY;
-  output [22:0]S_AXI_RDATA;
+  output [23:0]S_AXI_RDATA;
   output S_AXI_BVALID;
   output S_AXI_RVALID;
   input S_AXI_ACLK;
@@ -454,7 +452,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
   wire S_AXI_AWVALID;
   wire S_AXI_BREADY;
   wire S_AXI_BVALID;
-  wire [22:0]S_AXI_RDATA;
+  wire [23:0]S_AXI_RDATA;
   wire S_AXI_RREADY;
   wire S_AXI_RVALID;
   wire S_AXI_WVALID;
@@ -476,7 +474,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
   wire w_best_id_flag3;
   wire w_best_id_flag4;
   wire w_drone_detected_flag;
-  wire [1:1]w_frame_counter;
+  wire [1:0]w_frame_counter;
 
   (* SOFT_HLUTNM = "soft_lutpair107" *) 
   LUT3 #(
@@ -547,7 +545,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
         .I1(S_AXI_ARADDR[0]),
         .I2(S_AXI_ARADDR[1]),
         .O(p_2_out[11]));
-  (* SOFT_HLUTNM = "soft_lutpair116" *) 
+  (* SOFT_HLUTNM = "soft_lutpair117" *) 
   LUT3 #(
     .INIT(8'h04)) 
     \axi_rdata[12]_i_1 
@@ -579,7 +577,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
         .I1(S_AXI_ARADDR[0]),
         .I2(S_AXI_ARADDR[1]),
         .O(p_2_out[15]));
-  (* SOFT_HLUTNM = "soft_lutpair115" *) 
+  (* SOFT_HLUTNM = "soft_lutpair116" *) 
   LUT3 #(
     .INIT(8'h04)) 
     \axi_rdata[16]_i_1 
@@ -603,7 +601,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
         .I1(S_AXI_ARADDR[0]),
         .I2(S_AXI_ARADDR[1]),
         .O(p_2_out[18]));
-  (* SOFT_HLUTNM = "soft_lutpair114" *) 
+  (* SOFT_HLUTNM = "soft_lutpair115" *) 
   LUT3 #(
     .INIT(8'h04)) 
     \axi_rdata[19]_i_1 
@@ -611,7 +609,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
         .I1(w_best_id_flag4),
         .I2(S_AXI_ARADDR[1]),
         .O(p_2_out[19]));
-  (* SOFT_HLUTNM = "soft_lutpair118" *) 
+  (* SOFT_HLUTNM = "soft_lutpair119" *) 
   LUT3 #(
     .INIT(8'h04)) 
     \axi_rdata[1]_i_1 
@@ -629,10 +627,18 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
         .O(p_2_out[20]));
   (* SOFT_HLUTNM = "soft_lutpair114" *) 
   LUT3 #(
+    .INIT(8'h0E)) 
+    \axi_rdata[21]_i_1 
+       (.I0(w_frame_counter[0]),
+        .I1(S_AXI_ARADDR[0]),
+        .I2(S_AXI_ARADDR[1]),
+        .O(p_2_out[21]));
+  (* SOFT_HLUTNM = "soft_lutpair114" *) 
+  LUT3 #(
     .INIT(8'h04)) 
     \axi_rdata[22]_i_1 
        (.I0(S_AXI_ARADDR[0]),
-        .I1(w_frame_counter),
+        .I1(w_frame_counter[1]),
         .I2(S_AXI_ARADDR[1]),
         .O(p_2_out[22]));
   LUT2 #(
@@ -641,6 +647,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
        (.I0(S_AXI_ARREADY),
         .I1(S_AXI_ARVALID),
         .O(axi_rvalid01_out));
+  (* SOFT_HLUTNM = "soft_lutpair119" *) 
   LUT2 #(
     .INIT(4'h2)) 
     \axi_rdata[28]_i_2 
@@ -671,7 +678,7 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
         .I1(w_best_id2[0]),
         .I2(S_AXI_ARADDR[1]),
         .O(p_2_out[4]));
-  (* SOFT_HLUTNM = "soft_lutpair117" *) 
+  (* SOFT_HLUTNM = "soft_lutpair118" *) 
   LUT3 #(
     .INIT(8'h04)) 
     \axi_rdata[5]_i_1 
@@ -789,17 +796,23 @@ module interconnect_axi_drone_detector_0_2_axi_drone_detector
         .D(p_2_out[20]),
         .Q(S_AXI_RDATA[20]),
         .R(u_PL_Connector_n_1));
+  FDRE \axi_rdata_reg[21] 
+       (.C(S_AXI_ACLK),
+        .CE(axi_rvalid01_out),
+        .D(p_2_out[21]),
+        .Q(S_AXI_RDATA[21]),
+        .R(u_PL_Connector_n_1));
   FDRE \axi_rdata_reg[22] 
        (.C(S_AXI_ACLK),
         .CE(axi_rvalid01_out),
         .D(p_2_out[22]),
-        .Q(S_AXI_RDATA[21]),
+        .Q(S_AXI_RDATA[22]),
         .R(u_PL_Connector_n_1));
   FDRE \axi_rdata_reg[28] 
        (.C(S_AXI_ACLK),
         .CE(axi_rvalid01_out),
         .D(p_2_out[28]),
-        .Q(S_AXI_RDATA[22]),
+        .Q(S_AXI_RDATA[23]),
         .R(u_PL_Connector_n_1));
   FDRE \axi_rdata_reg[2] 
        (.C(S_AXI_ACLK),
@@ -28523,8 +28536,8 @@ endmodule
 (* ORIG_REF_NAME = "tdoa_correlator" *) 
 module interconnect_axi_drone_detector_0_2_tdoa_correlator
    (w_best_id_flag1,
-    w_frame_counter,
     Q,
+    w_frame_counter,
     p_1_out__4_0,
     p_1_out__0_0,
     E,
@@ -28534,17 +28547,17 @@ module interconnect_axi_drone_detector_0_2_tdoa_correlator
     A,
     p_1_out__7_0,
     p_1_out__7_1,
-    \frame_counter_reg[0]_0 ,
     S_AXI_ARESETN,
     pcm_ready_flag,
     best_id_flag_reg_0,
     p_1_out__0_1,
     p_1_out__7_2,
     p_1_out__6_0,
+    \frame_counter_reg[0]_0 ,
     \counter_reg[7]_0 );
   output w_best_id_flag1;
-  output [0:0]w_frame_counter;
   output [3:0]Q;
+  output [1:0]w_frame_counter;
   input p_1_out__4_0;
   input p_1_out__0_0;
   input [0:0]E;
@@ -28554,13 +28567,13 @@ module interconnect_axi_drone_detector_0_2_tdoa_correlator
   input [15:0]A;
   input p_1_out__7_0;
   input p_1_out__7_1;
-  input \frame_counter_reg[0]_0 ;
   input S_AXI_ARESETN;
   input pcm_ready_flag;
   input best_id_flag_reg_0;
   input p_1_out__0_1;
   input p_1_out__7_2;
   input p_1_out__6_0;
+  input \frame_counter_reg[0]_0 ;
   input [0:0]\counter_reg[7]_0 ;
 
   wire [15:0]A;
@@ -28821,6 +28834,8 @@ module interconnect_axi_drone_detector_0_2_tdoa_correlator
   wire [7:0]counter_reg;
   wire [0:0]\counter_reg[7]_0 ;
   wire \frame_counter[0]_i_1_n_0 ;
+  wire \frame_counter[1]_i_1_n_0 ;
+  wire \frame_counter[1]_i_2_n_0 ;
   wire \frame_counter_reg[0]_0 ;
   wire [15:0]\memory_reg[0]_14 ;
   wire [15:0]\memory_reg[1]_17 ;
@@ -29560,7 +29575,7 @@ module interconnect_axi_drone_detector_0_2_tdoa_correlator
   wire pcm_ready_flag;
   wire [15:0]pcm_signal_out;
   wire w_best_id_flag1;
-  wire [0:0]w_frame_counter;
+  wire [1:0]w_frame_counter;
   wire [3:0]\NLW_best_value_reg[39]_i_19_O_UNCONNECTED ;
   wire [3:0]\NLW_best_value_reg[39]_i_28_O_UNCONNECTED ;
   wire [3:0]\NLW_best_value_reg[39]_i_3_O_UNCONNECTED ;
@@ -34122,7 +34137,6 @@ module interconnect_axi_drone_detector_0_2_tdoa_correlator
         .D(comparing_i_1_n_0),
         .Q(comparing),
         .R(\frame_counter_reg[0]_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair80" *) 
   LUT1 #(
     .INIT(2'h1)) 
     \comporator_id[0]_i_1 
@@ -34306,13 +34320,36 @@ module interconnect_axi_drone_detector_0_2_tdoa_correlator
         .I2(comparing),
         .I3(comporator_id_reg[3]),
         .I4(comporator_id_reg[2]),
-        .I5(w_frame_counter),
+        .I5(w_frame_counter[0]),
         .O(\frame_counter[0]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hDFFFFFFF20000000)) 
+    \frame_counter[1]_i_1 
+       (.I0(w_frame_counter[0]),
+        .I1(comporator_id_reg[2]),
+        .I2(comporator_id_reg[3]),
+        .I3(comparing),
+        .I4(\frame_counter[1]_i_2_n_0 ),
+        .I5(w_frame_counter[1]),
+        .O(\frame_counter[1]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair80" *) 
+  LUT2 #(
+    .INIT(4'h1)) 
+    \frame_counter[1]_i_2 
+       (.I0(comporator_id_reg[1]),
+        .I1(comporator_id_reg[0]),
+        .O(\frame_counter[1]_i_2_n_0 ));
   FDRE \frame_counter_reg[0] 
        (.C(S_AXI_ACLK),
         .CE(1'b1),
         .D(\frame_counter[0]_i_1_n_0 ),
-        .Q(w_frame_counter),
+        .Q(w_frame_counter[0]),
+        .R(\frame_counter_reg[0]_0 ));
+  FDRE \frame_counter_reg[1] 
+       (.C(S_AXI_ACLK),
+        .CE(1'b1),
+        .D(\frame_counter[1]_i_1_n_0 ),
+        .Q(w_frame_counter[1]),
         .R(\frame_counter_reg[0]_0 ));
   FDRE \memory_reg[0][0] 
        (.C(S_AXI_ACLK),

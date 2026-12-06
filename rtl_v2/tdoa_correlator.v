@@ -134,7 +134,9 @@ module tdoa_correlator(
                    
                         best_id <= 4'd0;
                         best_id_flag <= 1'b0;
+                        
                         best_value <= accumulator[0];
+        
                     
                     end
                     
