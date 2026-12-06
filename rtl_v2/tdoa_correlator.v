@@ -12,8 +12,9 @@ module tdoa_correlator(
     input wire signed [15:0] pcm_signal_in, // Pcm signal from different microphones
     
     output reg [3:0] best_id, // Best memory ID from calculations, used for calculations.
-    output reg best_id_flag
+    output reg best_id_flag,
     
+    output reg [1:0] frame_counter
     
     );
     
@@ -54,6 +55,7 @@ module tdoa_correlator(
     
     
     
+    
     always @(posedge clock_100m) begin
     
         if (reset) begin // Resets Values to zero
@@ -72,6 +74,7 @@ module tdoa_correlator(
                 counter <= 8'd0;
                 best_id_flag <= 1'b0;
                 
+                frame_counter <= 2'd0;
                 
         
         end
@@ -96,6 +99,7 @@ module tdoa_correlator(
                     
                     comparing <= 1'b0;
                     best_id_flag <= 1'b1;
+                    frame_counter <= frame_counter + 2'd1;
                     
                                     
                 end
@@ -130,7 +134,7 @@ module tdoa_correlator(
                    
                         best_id <= 4'd0;
                         best_id_flag <= 1'b0;
-                        best_value <= 40'd0;
+                        best_value <= accumulator[0];
                     
                     end
                     

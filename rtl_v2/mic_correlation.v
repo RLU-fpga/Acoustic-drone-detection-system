@@ -12,8 +12,7 @@ module mic_correlation(
     
     output reg drone_detected_flag,
     
-    output wire signed [15:0] microphone0_delayed_out 
-    
+    output wire signed [15:0] microphone0_delayed_out    
     
     
     
@@ -47,6 +46,7 @@ module mic_correlation(
     
     reg signed [39:0] accumulator_0, accumulator_8; // Accumulators for auto correlation
     
+    
     assign microphone0_delayed_out = memory0[4];
     
     always @(posedge clock_100m) begin
@@ -58,6 +58,7 @@ module mic_correlation(
             accumulator_0 <= 40'd0;
             accumulator_8 <= 40'd0;
             drone_detected_flag <= 1'b0;
+            
         
         end
         
@@ -82,6 +83,7 @@ module mic_correlation(
                     
                     accumulator_0 <= 40'sd0;
                     accumulator_8 <= 40'sd0;
+                    
                 
                 end
                 else if(counter == 255) begin
@@ -90,6 +92,7 @@ module mic_correlation(
                     
                     accumulator_0 <= 40'sd0;
                     accumulator_8 <= 40'sd0;
+                    
                     
                 end
                 

@@ -55,6 +55,8 @@ module axi_drone_detector(
     wire w_best_id_flag3;
     wire w_best_id_flag4;
     
+    wire [1:0] w_frame_counter;
+    
     PL_Connector u_PL_Connector(
     
         .clock_100m (S_AXI_ACLK),
@@ -70,7 +72,9 @@ module axi_drone_detector(
         .best_id_flag1 (w_best_id_flag1),
         .best_id_flag2 (w_best_id_flag2),
         .best_id_flag3 (w_best_id_flag3),
-        .best_id_flag4 (w_best_id_flag4)
+        .best_id_flag4 (w_best_id_flag4),
+        
+        .frame_counter (w_frame_counter)
         
         
     );
@@ -90,7 +94,8 @@ module axi_drone_detector(
     wire [31:0] pl_status_reg;
     assign pl_status_reg = {
     
-        11'd0, //[31:21] Reserve
+        9'd0, //[31:23] Reserve
+        w_frame_counter, // [22:21]
         w_drone_detected_flag, // [20]
         w_best_id_flag4, // [19]
         w_best_id_flag3, // [18]

@@ -32,11 +32,13 @@ int main(){
         u32 flag3 = (status >> 18) & 0x1;
         u32 flag4 = (status >> 19) & 0x1;
         u32 drone = (status >> 20) & 0x1;
+        
+        u32 frame_counter = (status >> 21) & 0x3;
 
-        xil_printf("RAW: 0x%08X | DRONE: %u | FLAGS: %u%u%u%u | IDs: [%u, %u, %u, %u]\r\n",
-                   status, drone, flag4, flag3, flag2, flag1, id1, id2, id3, id4);
+        xil_printf("RAW: 0x%08X | FRAME_COUNTER: 0x%02X | DRONE: %u | FLAGS: %u%u%u%u | IDs: [%u, %u, %u, %u]\r\n",
+                   status, frame_counter, drone, flag4, flag3, flag2, flag1, id1, id2, id3, id4);
 
-        sleep(1);
+        usleep(13);
     }
 
     

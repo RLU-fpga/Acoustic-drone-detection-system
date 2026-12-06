@@ -20,7 +20,9 @@ module PL_Connector(
     output wire best_id_flag1,
     output wire best_id_flag2,
     output wire best_id_flag3,
-    output wire best_id_flag4
+    output wire best_id_flag4,
+    
+    output wire [1:0] frame_counter
     
     );
     
@@ -36,6 +38,10 @@ module PL_Connector(
     
     wire [3:0] w_best_id [1:4];
     wire w_best_id_flag [1:4]; 
+    
+    wire [1:0] w_frame_counter [1:4];
+    
+    assign frame_counter = w_frame_counter[1];
     
     assign best_id1 = w_best_id[1];
     assign best_id2 = w_best_id[2];
@@ -122,11 +128,14 @@ module PL_Connector(
             .memory0 (w_memory0),
             .drone_detected_flag (w_drone_detected_flag),
             .best_id (w_best_id[z]),
-            .best_id_flag (w_best_id_flag[z])
+            .best_id_flag (w_best_id_flag[z]),
+            .frame_counter (frame_counter[z])
     
         );
         end
     endgenerate
+    
+    
     
     
 endmodule
